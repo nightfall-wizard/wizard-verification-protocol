@@ -582,3 +582,26 @@ GATE 6 remains BLOCKED.
 
 Independent physical-device trials and independent
 review remain outstanding.
+
+## v1.25 — Authenticated rollback and recovery research
+
+A bounded local conformance runner independently
+rechecks consecutive v1.22 signed artifact sets,
+verifies signed predecessor continuity, rejects stale
+replay, simulates local storage rollback, detects it
+against an external commitment and reconstructs the
+pinned recipient floor using authenticated evidence.
+
+Original artifacts remain unchanged.
+
+Real independent-device retention, remote outage
+recovery and independent operator review remain open.
+
+Gate 3: PARTIALLY IMPLEMENTED.
+Gate 4: INCOMPLETE.
+Gate 5: NOT COMPLETED.
+Gate 6: BLOCKED.
+
+See [v1.25 recovery research](AUNEYA-RECOVERY-V1.25.md).
+
+No network or economic activation.

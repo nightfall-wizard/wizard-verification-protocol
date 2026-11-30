@@ -222,6 +222,7 @@ MILESTONES = (
     ('1.22','Offline dual-runtime Gate 3 field-trial verification','auneya_fieldtrial_v122.py','AUNEYA-GATE3-FIELDTRIAL-V1.22.md','test_auneya_fieldtrial_v122.py'),
     ('1.23','Merkle evidence transparency and dual-runtime inclusion','auneya_transparency_v123.py','AUNEYA-TRANSPARENCY-V1.23.md','test_auneya_transparency_v123.py'),
     ('1.24','Compact Merkle consistency with dual-runtime prefix verification','auneya_consistency_v124.py','AUNEYA-CONSISTENCY-V1.24.md','test_auneya_consistency_v124.py'),
+    ('1.25','Authenticated rollback and recovery conformance','auneya_recovery_v125.py','AUNEYA-RECOVERY-V1.25.md','test_auneya_recovery_v125.py'),
 )
 
 
@@ -621,7 +622,7 @@ def render(root=ROOT):
         f'| WVP published stable | **[{snap["wvp"]}]({p_wvp})** · [always-current release]({LATEST}) |',
         f'| WVP source package | **`{source}`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |',
         f'| AUNEYA published research preview | **[{snap["auneya_preview"]}]({p_aun})** · distinct from WVP |',
-        f'| AUNEYA research implementation | **v{research}** · [compact Merkle consistency research](docs/auneya/AUNEYA-CONSISTENCY-V1.24.md); not a published v{research} release |',
+        f'| AUNEYA research implementation | **v{research}** · [authenticated recovery research](docs/auneya/AUNEYA-RECOVERY-V1.25.md); not a published v{research} release |',
         '| AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |',
         '',
         f'*Release API snapshot checked on {snap["observed_utc"]} UTC; this snapshot is not real-time. ',
@@ -697,6 +698,7 @@ def render(root=ROOT):
         'python3 -m unittest discover -s tests -p "test_auneya_consistency_v124.py" -v',
         'python3 -m unittest discover -s tests -p "test_wvp_release_truth.py" -v',
         'python3 -m unittest discover -s tests -p "test_wvp_source_verify.py" -v',
+        'python3 -m unittest discover -s tests -p "test_auneya_recovery_v125.py" -v',
         'python3 tools/readme_truth.py --check',
         '```',
         '',
@@ -719,6 +721,7 @@ def render(root=ROOT):
         '- [Gate 3 field-trial verifier v1.22](docs/auneya/AUNEYA-GATE3-FIELDTRIAL-V1.22.md) — pinned quorum, signed ACK and recipient floor, cross-verified in two runtimes; real separate-device gate still open.',
         '- [Evidence transparency v1.23](docs/auneya/AUNEYA-TRANSPARENCY-V1.23.md) — Merkle inclusion in Python/Node and externally pinned prefix history; real independent anchors still open.',
         '- [Merkle consistency v1.24](docs/auneya/AUNEYA-CONSISTENCY-V1.24.md) — compact RFC 9162 prefix proofs in Python/Node with bounded file input; independent retention still open.',
+        '- [Authenticated rollback recovery v1.25](docs/auneya/AUNEYA-RECOVERY-V1.25.md) — local authenticated recovery conformance; independent physical-device retention remains open.',
         '- [WVP release identity policy](docs/release/WVP-RELEASE-TRUTH-AND-AUNEYA-GATES.md) — release/source distinction.',
         '- [Security disclosures](SECURITY.md) · [MIT license](LICENSE).',
         '',

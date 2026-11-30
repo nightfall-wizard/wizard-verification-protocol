@@ -774,3 +774,26 @@ binary safety or production readiness.
 See [technical specification](../release/WVP-V060-SOURCE-VERIFICATION.md).
 
 The whitepaper remains a research draft.
+
+## v1.25 research note — authenticated state recovery
+
+Two consecutive signed artifact sets are independently
+verified using the existing Python and Node.js
+implementations. A bounded local experiment checks
+stale replay rejection, simulated state rollback,
+externally pinned floor mismatch and exact restoration
+through authenticated successor admission.
+
+An unprotected rolled-back local floor can still
+accept old authenticated evidence. Therefore external
+trust provenance and genuinely independent retention
+remain indispensable.
+
+The experiment does not establish physical-device
+independence, remote availability, distributed
+rollback immunity or independent security review.
+
+The whitepaper remains a technical research draft.
+All non-value and production restrictions remain.
+
+See [v1.25 recovery research](AUNEYA-RECOVERY-V1.25.md).
