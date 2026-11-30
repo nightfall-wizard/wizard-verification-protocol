@@ -35,6 +35,13 @@ jobs:
             -p 'test_readme_truth.py' \
             -v
 
+      - name: WVP source verification conformance
+        run: |
+          python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v
+          sha=$(git rev-parse HEAD)
+          git archive --format=tar --prefix=wvp-v0.6.0/ HEAD | gzip -n -9 > /tmp/wvp-candidate.tar.gz
+          python3 tools/wvp_source_verify.py --repo . --commit "$sha" --tag v0.6.0 /tmp/wvp-candidate.tar.gz > /tmp/wvp-source-verification.json
+
       - name: Detect changed published releases
         if: github.event_name == 'schedule'
         env:

@@ -1,6 +1,16 @@
 
 # Changelog
 
+## WVP 0.6.0 - Commit-bound source verification
+
+- Added complete source archive content verification.
+- Added deterministic per-file SHA-256 evidence.
+- Added resource budgets and adversarial regression tests.
+- Integrated verification into gated source publication.
+- Preserved generated README and separate version tracks.
+- No independent audit, device independence, mainnet,
+  token or reproducible binary build claim.
+
 ## WVP 0.5.2 — Re-executable local evidence
 
 - Source-bound canonical evidence, adversarial tests and README truth.
