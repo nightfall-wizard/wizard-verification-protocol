@@ -146,7 +146,7 @@ def report(releases, root=ROOT):
 
         match = (
             re.search(
-                r'^# AUNEYA/WVP v(\d+)\.(\d+)',
+                r'^# AUNEYA(?:/WVP)? v(\d+)\.(\d+)\b',
                 titles[0]
             )
             if titles

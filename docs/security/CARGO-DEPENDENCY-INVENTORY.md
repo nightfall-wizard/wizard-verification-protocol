@@ -23,7 +23,7 @@ Inventory scope:
 ## Current Cargo.lock Hash
 
 ```text
-ee88778f653e2a0e64eeaa00e075182b11d210ed009d36baf780e43afc365e67  Cargo.lock
+06f56409f7d26e5af277ee6f9e5cf30ff9e1b0124ec8fbc1e7bb9d043bb692e9  Cargo.lock
 ```
 
 ---
@@ -55,7 +55,7 @@ Summary:
 - total dependency-tree lines: 57
 
 ```text
-wvp-release-check v0.5.2 (/data/data/com.termux/files/home/wizard-verification-protocol/reference/rust/wvp-release-check)
+wvp-release-check v0.6.0
 ├── serde v1.0.229
 │   ├── serde_core v1.0.229
 │   └── serde_derive v1.0.229 (proc-macro)
@@ -139,3 +139,8 @@ When dependencies change, update:
 3. `docs/security/CARGO-DEPENDENCY-INVENTORY.md`,
 4. the release quality gate result.
 
+## WVP v0.6.0 version transition
+
+Only the WVP workspace package version changed.
+All third-party dependency records, sources,
+checksums and relationships remain unchanged.

@@ -133,3 +133,20 @@ class ReleaseTruthTests(unittest.TestCase):
         self.assertFalse(
             result['independent_audit_proven']
         )
+
+class CurrentResearchIdentityTests(unittest.TestCase):
+
+    def test_current_research_identity(self):
+        releases = [{
+            'tag_name': 'v0.5.2',
+            'html_url': 'https://example.invalid',
+        }]
+
+        result = mod.report(releases, SRC)
+
+        self.assertEqual(
+            result[
+                'latest_documented_auneya_research_capability'
+            ],
+            '1.24',
+        )
