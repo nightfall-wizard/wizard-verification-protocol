@@ -566,3 +566,19 @@ No mainnet or economic activation. See AUNEYA-CONSISTENCY-V1.24.md.
 
 The Merkle readers enforce descriptor-based bounded input and consistent
 v1.24 proof limits. Existing Gate 3–6 acceptance boundaries are unchanged.
+
+## WVP v0.6.0 source identity
+
+Commit-bound source verification strengthens Gate 4
+public reproducibility preparation and supports Gate 3
+controlled device-trial source identity.
+
+See [source verification specification](../release/WVP-V060-SOURCE-VERIFICATION.md).
+
+GATE 3 remains PARTIALLY IMPLEMENTED.
+GATE 4 remains INCOMPLETE.
+GATE 5 remains not completed.
+GATE 6 remains BLOCKED.
+
+Independent physical-device trials and independent
+review remain outstanding.

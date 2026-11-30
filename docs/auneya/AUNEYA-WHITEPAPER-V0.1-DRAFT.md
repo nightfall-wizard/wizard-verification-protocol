@@ -757,3 +757,20 @@ See AUNEYA-CONSISTENCY-V1.24.md.
 
 The v1.23/v1.24 local readers use checked descriptors and bounded input.
 No wire-format or trust-model change; no independent-retention claim.
+
+## WVP v0.6.0 source identity extension
+
+The WVP core includes a bounded source archive
+verification profile against a separately supplied
+Git commit.
+
+The profile verifies complete regular-file inventories,
+file content commitments and executable mode semantics.
+
+It contributes to technical reproducibility preparation
+without establishing independent devices, consensus,
+binary safety or production readiness.
+
+See [technical specification](../release/WVP-V060-SOURCE-VERIFICATION.md).
+
+The whitepaper remains a research draft.

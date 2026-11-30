@@ -31,3 +31,20 @@ A new patch release requires a clean candidate commit, successful Python/Node/Ru
 Publication is blocked when the gates cannot be verified.
 
 No untrusted signing key is generated or private key used.
+
+## WVP v0.6.0 controlled minor transition
+
+The specific transition from 0.5.2 to 0.6.0 is
+authorized by commit-bound source verification.
+
+Other version transitions retain the existing
+next-patch publication policy.
+
+The source publication gate requires README integrity
+and verification of the source archive against the
+selected main commit before tag creation.
+
+A canonical source verification report accompanies
+the source archive.
+
+Existing claim boundaries remain unchanged.

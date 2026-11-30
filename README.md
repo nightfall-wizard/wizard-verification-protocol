@@ -26,7 +26,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | Track | Verified status |
 | --- | --- |
 | WVP published stable | **[v0.5.2](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.5.2)** · [always-current release](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
-| WVP source package | **`0.5.2`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
+| WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published research preview | **[auneya-v1.5.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v1.5.0)** · distinct from WVP |
 | AUNEYA research implementation | **v1.24** · [compact Merkle consistency research](docs/auneya/AUNEYA-CONSISTENCY-V1.24.md); not a published v1.24 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
@@ -36,6 +36,9 @@ The WVP `releases/latest` link is live. Source: [`published release evidence`](d
 <!-- WVP-RELEASE-TRUTH:END -->
 
 ## WVP verification surface
+
+- [WVP v0.6.0 commit-bound source verification](tools/wvp_source_verify.py) verifies complete regular-file inventories and SHA-256 commitments against a pinned Git commit.
+- [Source verification specification](docs/release/WVP-V060-SOURCE-VERIFICATION.md) and [adversarial tests](tests/test_wvp_source_verify.py). Source identity is not an independent audit or binary safety claim.
 
 - [Rust release checker](reference/rust/wvp-release-check/src/lib.rs) and [adversarial classification tests](reference/rust/wvp-release-check/tests/adversarial_classification.rs) separate recorded evidence from unsupported release claims.
 - [Release-truth guard](tools/wvp_release_truth.py) distinguishes published WVP, source packages and AUNEYA research versions.
@@ -118,6 +121,7 @@ python3 -m unittest discover -s tests -p "test_auneya_fieldtrial_v122.py" -v
 python3 -m unittest discover -s tests -p "test_auneya_transparency_v123.py" -v
 python3 -m unittest discover -s tests -p "test_auneya_consistency_v124.py" -v
 python3 -m unittest discover -s tests -p "test_wvp_release_truth.py" -v
+python3 -m unittest discover -s tests -p "test_wvp_source_verify.py" -v
 python3 tools/readme_truth.py --check
 ```
 

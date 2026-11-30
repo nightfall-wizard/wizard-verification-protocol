@@ -8,6 +8,7 @@ on:
       - WVP Security Invariants
       - WVP Release-Reality Check
       - WVP Release Identity Guard
+      - README Evidence Truth
     types: [completed]
 
 permissions:
@@ -50,9 +51,10 @@ jobs:
               .name == "security-invariants" or
               .name == "Rust reference implementations" or
               .name == "release-reality-check" or
-              .name == "release-identity"
+              .name == "release-identity" or
+              .name == "documentation-integrity"
             )] as $c |
-            ([$c[].name] | unique | length) == 5 and
+            ([$c[].name] | unique | length) == 6 and
             all($c[]; .status == "completed" and .conclusion == "success")
           ' /tmp/wvp-checks.json >/dev/null; then
 
@@ -84,10 +86,54 @@ jobs:
               map(int, sys.argv[2].split('.'))
           )
 
-          assert b == (a[0], a[1], a[2] + 1), (
+          allowed = (
+              b == (a[0], a[1], a[2] + 1)
+              or (a == (0, 5, 2) and b == (0, 6, 0))
+          )
+          assert allowed, (
               'Unexpected release version jump'
           )
           PY
+
+          mkdir -p /tmp/wvp-assets
+
+          asset="wvp-$tag-source.tar.gz"
+
+          git archive --format=tar --prefix="wvp-$tag/" HEAD |
+            gzip -n -9 > "/tmp/wvp-assets/$asset"
+
+          (
+            cd /tmp/wvp-assets
+            sha256sum "$asset" > "$asset.sha256"
+            sha256sum -c "$asset.sha256"
+          )
+
+          python3 tools/readme_truth.py --check
+
+          python3 tools/wvp_source_verify.py \
+            --repo . \
+            --commit "$sha" \
+            --tag "$tag" \
+            "/tmp/wvp-assets/$asset" \
+            > "/tmp/wvp-assets/WVP-$tag-SOURCE-VERIFICATION.json"
+
+          sha256=$(sha256sum "/tmp/wvp-assets/$asset" | cut -d' ' -f1)
+
+          jq -n \
+            --arg tag "$tag" \
+            --arg commit "$sha" \
+            --arg digest "$sha256" \
+            '{
+              tag:$tag,
+              source_commit:$commit,
+              source_archive_sha256:$digest,
+              distribution:"source-only-unsigned",
+              signed_binary:false,
+              independent_audit_proven:false,
+              mainnet_or_token_active:false
+            }' > "/tmp/wvp-assets/WVP-$tag-MANIFEST.json"
+
+          [ "$(gh api "repos/$repo/branches/main" --jq .commit.sha)" = "$sha" ] || exit 1
 
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
@@ -110,42 +156,12 @@ jobs:
             exit 0
           fi
 
-          mkdir -p /tmp/wvp-assets
-
-          asset="wvp-$tag-source.tar.gz"
-
-          git archive --format=tar --prefix="wvp-$tag/" HEAD |
-            gzip -n -9 > "/tmp/wvp-assets/$asset"
-
-          (
-            cd /tmp/wvp-assets
-            sha256sum "$asset" > "$asset.sha256"
-            sha256sum -c "$asset.sha256"
-          )
-
-          sha256=$(sha256sum "/tmp/wvp-assets/$asset" | cut -d' ' -f1)
-
-          jq -n \
-            --arg tag "$tag" \
-            --arg commit "$sha" \
-            --arg digest "$sha256" \
-            '{
-              tag:$tag,
-              source_commit:$commit,
-              source_archive_sha256:$digest,
-              distribution:"source-only-unsigned",
-              signed_binary:false,
-              independent_audit_proven:false,
-              mainnet_or_token_active:false
-            }' > "/tmp/wvp-assets/WVP-$tag-MANIFEST.json"
-
-          [ "$(gh api "repos/$repo/branches/main" --jq .commit.sha)" = "$sha" ] || exit 1
-
           gh release create "$tag" \
             "/tmp/wvp-assets/$asset" \
             "/tmp/wvp-assets/$asset.sha256" \
             "/tmp/wvp-assets/WVP-$tag-MANIFEST.json" \
+            "/tmp/wvp-assets/WVP-$tag-SOURCE-VERIFICATION.json" \
             --repo "$repo" \
             --verify-tag \
             --title "WVP $tag" \
-            --notes "WVP version identity and live release status improvement. Source-only unsigned; required CI gates passed on $sha. No independent audit, token, mainnet, signed binary or reproducibility proof is claimed."
+            --notes "Commit-bound source archive verification and release identity. Source-only unsigned; required CI gates passed on $sha. No independent audit, token, mainnet, signed binary or reproducibility proof is claimed."
