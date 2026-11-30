@@ -34,3 +34,14 @@ Simulated devices and test signing keys cannot
 establish independent physical-device acceptance.
 
 Independent review remains required.
+
+## v1.25 local recovery conformance
+
+The authenticated recovery runner provides
+reproducible local rollback and recovery test evidence
+for two consecutive signed recipient artifact sets.
+
+See [v1.25 recovery research](AUNEYA-RECOVERY-V1.25.md).
+
+A successful local rehearsal is not a real physical
+second-device experiment and does not complete Gate 3.

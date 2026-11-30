@@ -148,5 +148,5 @@ class CurrentResearchIdentityTests(unittest.TestCase):
             result[
                 'latest_documented_auneya_research_capability'
             ],
-            '1.24',
+            '1.25',
         )
