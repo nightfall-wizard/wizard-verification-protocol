@@ -144,9 +144,31 @@ class CurrentResearchIdentityTests(unittest.TestCase):
 
         result = mod.report(releases, SRC)
 
+        registry_spec = importlib.util.spec_from_file_location(
+            'readme_truth_release_registry',
+            SRC / 'tools/readme_truth.py',
+        )
+
+        registry = importlib.util.module_from_spec(
+            registry_spec
+        )
+
+        registry_spec.loader.exec_module(registry)
+
+        registry.evidence(SRC)
+
+        expected = registry.MILESTONES[-1][0]
+
         self.assertEqual(
             result[
                 'latest_documented_auneya_research_capability'
             ],
-            '1.25',
+            expected,
+        )
+
+        self.assertEqual(
+            registry.render(SRC),
+            (SRC / 'README.md').read_text(
+                encoding='utf-8'
+            ),
         )

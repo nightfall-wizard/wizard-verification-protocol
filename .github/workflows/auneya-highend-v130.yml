@@ -1,0 +1,75 @@
+name: AUNEYA High-End Research
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conformance:
+    name: AUNEYA batch conformance
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Runtime verification
+        run: |
+          python3 --version
+          node --version
+          openssl version
+          python3 -c 'import ssl; assert ssl.HAS_TLSv1_3'
+
+      - name: Full AUNEYA regression suite
+        run: |
+          python3 -m unittest discover \
+            -s tests \
+            -p 'test_auneya*.py' \
+            -v
+
+      - name: WVP verification compatibility
+        run: |
+          python3 -m unittest discover \
+            -s tests \
+            -p test_wvp_source_verify.py \
+            -v
+
+          python3 -m unittest discover \
+            -s tests \
+            -p test_wvp_release_truth.py \
+            -v
+
+      - name: README evidence truth
+        run: |
+          python3 tools/readme_truth.py --check
+
+          python3 -m unittest discover \
+            -s tests \
+            -p test_readme_truth.py \
+            -v
+
+      - name: Verify final research identity
+        run: |
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, "tools")
+          import readme_truth
+          assert tuple(map(int, readme_truth.MILESTONES[-1][0].split("."))) >= (1, 30)
+          print("PASS: research milestone v" + readme_truth.MILESTONES[-1][0])
+          PY

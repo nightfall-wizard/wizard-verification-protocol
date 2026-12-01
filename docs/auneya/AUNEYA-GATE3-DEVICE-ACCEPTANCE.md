@@ -45,3 +45,85 @@ See [v1.25 recovery research](AUNEYA-RECOVERY-V1.25.md).
 
 A successful local rehearsal is not a real physical
 second-device experiment and does not complete Gate 3.
+
+## Integrated research progression v1.26-v1.30
+
+The five research steps form a cumulative architecture:
+
+- [v1.26 signed recovery](AUNEYA-ANCHOR-EVIDENCE-V1.26.md)
+- [v1.27 persistent admission](AUNEYA-PERSISTENT-STORE-V1.27.md)
+- [v1.28 portable field evidence](AUNEYA-PORTABLE-FIELD-V1.28.md)
+- [v1.29 controlled mutual TLS](AUNEYA-REMOTE-TRANSPORT-V1.29.md)
+- [v1.30 multi-witness quorum](AUNEYA-WITNESS-QUORUM-V1.30.md)
+
+## Remaining path to production-quality research
+
+These are future engineering targets, not implemented
+milestones or authorized production releases.
+
+### Stage A: operational independence
+
+- Real separately controlled physical-device trials.
+- Externally retained state commitments.
+- Actual producer and recipient rollback experiments.
+- Interrupted transfer and remote outage experiments.
+- Independent reproduction of results.
+
+### Stage B: lifecycle and resilient networking
+
+- Authenticated signer rotation and revocation.
+- Compromised-key recovery and trust migration.
+- Version negotiation and backwards compatibility.
+- Bounded queues, backpressure and connection budgets.
+- Peer availability, fault injection and soak testing.
+- Independently reviewable network traces.
+
+### Stage C: normative protocol conformance
+
+- Stable normative wire and evidence schemas.
+- Independent implementation of new verification paths.
+- Portable deterministic positive and negative vectors.
+- Machine-readable public conformance reports.
+- Reproducible build and software provenance evidence.
+- Formal safety and threat-model documentation.
+
+### Stage D: phone-first scalability
+
+- Android resource and battery measurements.
+- Offline-first evidence scheduling.
+- Privacy-preserving witness participation.
+- Adversarial load and abuse-resistance research.
+- Independent identity and Sybil-resistance analysis.
+- Explicit distributed safety and liveness assumptions.
+
+### Stage E: external validation
+
+- Independent cryptographic and security assessment.
+- Independent physical-device and operator evidence.
+- Privacy, abuse, legal and economic assessments.
+- Governance review and transparent remediation.
+
+### Stage F: production decision
+
+Production requires explicit approval after all
+mandatory evidence and review requirements are met.
+
+The phone-first witness network remains the long-term
+vision. No automatic economic or network activation.
+
+## Assurance boundaries
+
+Experimental non-value research only.
+
+Gate 2 remains PARTIALLY IMPLEMENTED.
+Gate 3 remains PARTIALLY IMPLEMENTED.
+Gate 4 remains INCOMPLETE.
+Gate 5 remains NOT COMPLETED.
+Gate 6 remains BLOCKED.
+
+No physical-device independence, external retention,
+independent audit, public network or production readiness
+is asserted.
+
+No token issuance, mainnet, value transfer, rewards,
+economic activation or legal clearance is authorized.
