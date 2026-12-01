@@ -28,7 +28,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [always-current release](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published research preview | **[auneya-v1.5.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v1.5.0)** · distinct from WVP |
-| AUNEYA research implementation | **v1.25** · [authenticated recovery research](docs/auneya/AUNEYA-RECOVERY-V1.25.md); not a published v1.25 release |
+| AUNEYA research implementation | **v1.30** · [latest research specification](docs/auneya/AUNEYA-WITNESS-QUORUM-V1.30.md); not a published v1.30 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-11-30T18:30:04Z UTC; this snapshot is not real-time.
@@ -83,6 +83,11 @@ Each row links to committed source, an engineering document and an adversarial t
 | v1.23 | Merkle evidence transparency and dual-runtime inclusion | [code](tools/auneya/auneya_transparency_v123.py) · [spec](docs/auneya/AUNEYA-TRANSPARENCY-V1.23.md) · [tests](tests/test_auneya_transparency_v123.py) |
 | v1.24 | Compact Merkle consistency with dual-runtime prefix verification | [code](tools/auneya/auneya_consistency_v124.py) · [spec](docs/auneya/AUNEYA-CONSISTENCY-V1.24.md) · [tests](tests/test_auneya_consistency_v124.py) |
 | v1.25 | Authenticated rollback and recovery conformance | [code](tools/auneya/auneya_recovery_v125.py) · [spec](docs/auneya/AUNEYA-RECOVERY-V1.25.md) · [tests](tests/test_auneya_recovery_v125.py) |
+| v1.26 | Challenge-bound signed recovery evidence | [code](tools/auneya/auneya_anchor_v126.py) · [spec](docs/auneya/AUNEYA-ANCHOR-EVIDENCE-V1.26.md) · [tests](tests/test_auneya_anchor_v126.py) |
+| v1.27 | Transactional challenge consumption and high-water admission | [code](tools/auneya/auneya_store_v127.py) · [spec](docs/auneya/AUNEYA-PERSISTENT-STORE-V1.27.md) · [tests](tests/test_auneya_store_v127.py) |
+| v1.28 | Portable pinned physical-device field evidence | [code](tools/auneya/auneya_field_v128.py) · [spec](docs/auneya/AUNEYA-PORTABLE-FIELD-V1.28.md) · [tests](tests/test_auneya_field_v128.py) |
+| v1.29 | Bounded mutual TLS field-evidence transport | [code](tools/auneya/auneya_remote_v129.py) · [spec](docs/auneya/AUNEYA-REMOTE-TRANSPORT-V1.29.md) · [tests](tests/test_auneya_remote_v129.py) |
+| v1.30 | Pinned multi-witness quorum recovery admission | [code](tools/auneya/auneya_network_v130.py) · [spec](docs/auneya/AUNEYA-WITNESS-QUORUM-V1.30.md) · [tests](tests/test_auneya_network_v130.py) |
 
 ## Roadmap and research gates
 
@@ -91,8 +96,8 @@ Based on the [v1.9 engineering roadmap](docs/auneya/AUNEYA-ROADMAP-V1.9.md):
 | Gate | Current evidence boundary |
 | --- | --- |
 | 1 · Authenticated peer evidence | Implemented as local research capability (v1.6) |
-| 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8) |
-| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); no independently proven remote retention |
+| 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8); v1.29 controlled mutual TLS research |
+| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery, persistent admission, portable evidence and quorum research; no independently proven remote retention |
 | 4 · Public reproducibility | Incomplete: v1.15 ACK and v1.16 full-quorum Node.js cross-language checks implemented as research; v1.18 schema, v1.19 adversarial checks and v1.20 candidate wire profile added; independent replication and normative ratification remain outstanding |
 | 5 · External validation | Not completed: real second-device trials, independent cryptographic/privacy/security/legal reviews |
 | 6 · Production decision | **BLOCKED** · no automatic network or economic activation |
@@ -124,6 +129,11 @@ python3 -m unittest discover -s tests -p "test_auneya_consistency_v124.py" -v
 python3 -m unittest discover -s tests -p "test_wvp_release_truth.py" -v
 python3 -m unittest discover -s tests -p "test_wvp_source_verify.py" -v
 python3 -m unittest discover -s tests -p "test_auneya_recovery_v125.py" -v
+python3 -m unittest discover -s tests -p "test_auneya_anchor_v126.py" -v
+python3 -m unittest discover -s tests -p "test_auneya_store_v127.py" -v
+python3 -m unittest discover -s tests -p "test_auneya_field_v128.py" -v
+python3 -m unittest discover -s tests -p "test_auneya_remote_v129.py" -v
+python3 -m unittest discover -s tests -p "test_auneya_network_v130.py" -v
 python3 tools/readme_truth.py --check
 ```
 
