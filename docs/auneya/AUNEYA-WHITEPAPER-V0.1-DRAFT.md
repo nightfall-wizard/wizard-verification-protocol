@@ -879,3 +879,36 @@ is asserted.
 
 No token issuance, mainnet, value transfer, rewards,
 economic activation or legal clearance is authorized.
+
+## Research architecture addendum - AUNEYA 2.x
+
+The proposed proof network combines WVP
+evidence verification with portable signed
+checkpoint certificates.
+
+A fixed policy defines the authorized Ed25519
+signers and a threshold exceeding two thirds.
+
+Checkpoint identities commit to a predecessor,
+sequence and evidence digest independently of
+the subset of qualifying witness signatures.
+
+Persistent witnesses serialize signing decisions
+and require a pinned previous state.
+
+Conflicting signatures in the same checkpoint
+slot constitute independently verifiable
+equivocation evidence.
+
+For quorum threshold t and roster size n,
+two certificates have at least 2t-n common
+signing identities.
+
+Accountability does not imply Byzantine
+consensus, liveness or independent operators.
+
+WVP source verification can supply the evidence
+commitment without changing WVP release identity.
+
+The v2 research track does not alter genesis,
+emission, economic or legal activation rules.
