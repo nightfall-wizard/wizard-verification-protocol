@@ -687,3 +687,29 @@ is asserted.
 
 No token issuance, mainnet, value transfer, rewards,
 economic activation or legal clearance is authorized.
+
+## AUNEYA 2.x - Proof network research architecture
+
+The 2.x research track introduces a unified
+checkpoint certificate profile.
+
+- [v2.0 portable proof certificates](AUNEYA-PROOF-CERTIFICATES-V2.0.md)
+- [v2.1 persistent witness state](AUNEYA-WITNESS-STATE-V2.1.md)
+- [v2.2 fork accountability and WVP bridge](AUNEYA-FORK-ACCOUNTABILITY-V2.2.md)
+
+Next research acceptance priorities:
+
+1. Integrate the authenticated v1.29 transport.
+2. Run independent physical-device experiments.
+3. Demonstrate externally retained witness state.
+4. Implement safe catch-up and membership transitions.
+5. Produce independent cross-runtime v2 test vectors.
+6. Obtain independent security and privacy review.
+
+Historical v1.x evidence remains unchanged.
+
+The new profile does not establish consensus
+liveness, Sybil resistance or public networking.
+
+Existing research gates and production blockers
+remain unchanged.

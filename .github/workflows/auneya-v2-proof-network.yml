@@ -1,0 +1,58 @@
+name: AUNEYA 2.x Proof Network
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auneya-v2-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  proof-network:
+    name: AUNEYA 2.x cryptographic verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Runtime verification
+        run: |
+          python3 --version
+          openssl version
+          git --version
+
+      - name: Version 2.0 certificates
+        run: |
+          python3 -m unittest discover -s tests -p test_auneya_proof_v20.py -v
+
+      - name: Version 2.1 persistent witnesses
+        run: |
+          python3 -m unittest discover -s tests -p test_auneya_state_v21.py -v
+
+      - name: Version 2.2 fork accountability
+        run: |
+          python3 -m unittest discover -s tests -p test_auneya_accountability_v22.py -v
+
+      - name: End-to-end proof network
+        run: |
+          python3 tools/auneya/auneya_v2_demo.py
+
+      - name: WVP source verification regressions
+        run: |
+          python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v
+
+      - name: README evidence integrity
+        run: |
+          python3 tools/readme_truth.py --check
+          python3 -m unittest discover -s tests -p test_readme_truth.py -v
