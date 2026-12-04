@@ -772,3 +772,25 @@ and external security review remain mandatory.
 
 No production or economic activation.
 <!-- ACCELERATED-EVOLUTION:END -->
+
+## AUNEYA v2.4 - Signed Keeper Heads
+
+Experimental non-value research.
+
+The signed keeper head implementation authenticates
+a keeper statement bound to a verified v2.0 quorum
+certificate and the corresponding v2.3 recipient floor.
+
+The verifier requires independently obtained policy,
+keeper identity and floor commitments.
+
+The implementation does not prove persistence,
+external retention, physical-device independence,
+global freshness or independent audit.
+
+Persistent keeper retention and challenge-bound
+responses remain subsequent engineering targets.
+
+Reference: AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md.
+
+All production and economic restrictions remain.

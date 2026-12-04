@@ -1,0 +1,48 @@
+name: AUNEYA v2.4 Cryptographic Conformance
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  keeper-conformance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Runtime versions
+        run: |
+          python3 --version
+          openssl version
+
+      - name: Cryptographic regression
+        run: |
+          for test in \
+            test_auneya_proof_v20.py \
+            test_auneya_state_v21.py \
+            test_auneya_accountability_v22.py \
+            test_auneya_catchup_v23.py \
+            test_auneya_keeper_v24.py
+          do
+            test -f "tests/$test"
+            python3 -m unittest discover -s tests -p "$test" -v
+          done
+
+      - name: README evidence integrity
+        run: |
+          python3 tools/readme_truth.py --check
+          python3 -m unittest discover -s tests -p test_readme_truth.py -v
