@@ -90,3 +90,14 @@ Added:
 Boundary:
 
 This changelog records WVP evidence process changes. It is not an audit and not proof of Nightfall safety.
+
+## AUNEYA v2.5 - Research implementation
+
+- Authenticated persistent keeper retention.
+- Atomic bounded quorum-chain advancement.
+- Externally pinned current and target floors.
+- Real Ed25519 adversarial regression tests.
+- Persistent restart and rollback detection research.
+- README evidence registry integration.
+- No change to WVP stable release identity.
+- No production or economic activation.

@@ -35,6 +35,11 @@ jobs:
             -p 'test_readme_truth.py' \
             -v
 
+      - name: AUNEYA persistent keeper retention conformance
+        run: |
+          openssl version
+          python3 -m unittest discover -s tests -p 'test_auneya_keeper_store_v25.py' -v
+
       - name: WVP source verification conformance
         run: |
           python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v
