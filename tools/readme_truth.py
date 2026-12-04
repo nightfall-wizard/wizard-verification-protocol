@@ -231,6 +231,7 @@ MILESTONES = (
     ('2.0', 'Portable signed proof certificates', 'auneya_proof_v20.py', 'AUNEYA-PROOF-CERTIFICATES-V2.0.md', 'test_auneya_proof_v20.py'),
     ('2.1', 'Transactional persistent witness state', 'auneya_state_v21.py', 'AUNEYA-WITNESS-STATE-V2.1.md', 'test_auneya_state_v21.py'),
     ('2.2', 'Cryptographic fork accountability and WVP source bridge', 'auneya_accountability_v22.py', 'AUNEYA-FORK-ACCOUNTABILITY-V2.2.md', 'test_auneya_accountability_v22.py'),
+    ('2.3', 'Persistent quorum catch-up and recovery admission', 'auneya_catchup_v23.py', 'AUNEYA-QUORUM-CATCHUP-V2.3.md', 'test_auneya_catchup_v23.py'),
 )
 
 
@@ -675,7 +676,7 @@ def render(root=ROOT):
         '| --- | --- |',
         '| 1 · Authenticated peer evidence | Implemented as local research capability (v1.6) |',
         '| 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8); v1.29 controlled mutual TLS research |',
-        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.2 certificate/accountability, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
+        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.3 certificate/accountability/catch-up, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
         '| 4 · Public reproducibility | Incomplete: v1.15 ACK and v1.16 full-quorum Node.js cross-language checks implemented as research; v1.18 schema, v1.19 adversarial checks and v1.20 candidate wire profile added; independent replication and normative ratification remain outstanding |',
         '| 5 · External validation | Not completed: real second-device trials, independent cryptographic/privacy/security/legal reviews |',
         '| 6 · Production decision | **BLOCKED** · no automatic network or economic activation |',
@@ -715,6 +716,7 @@ def render(root=ROOT):
         'python3 -m unittest discover -s tests -p "test_auneya_proof_v20.py" -v',
         'python3 -m unittest discover -s tests -p "test_auneya_state_v21.py" -v',
         'python3 -m unittest discover -s tests -p "test_auneya_accountability_v22.py" -v',
+        'python3 -m unittest discover -s tests -p "test_auneya_catchup_v23.py" -v',
         'python3 tools/readme_truth.py --check',
         '```',
         '',

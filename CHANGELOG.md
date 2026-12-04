@@ -1,6 +1,23 @@
 
 # Changelog
 
+## AUNEYA v2.3 - Persistent Quorum Catch-up
+
+Research implementation; not a published release.
+
+- Bounded v2.0 quorum certificate catch-up.
+- Externally pinned recipient floor commitments.
+- Atomic SQLite checkpoint admission.
+- Adversarial signature, replay, fork and rollback tests.
+- Concurrent update and transaction failure tests.
+- Phone-first bounded input validation.
+- Generated README and roadmap traceability.
+- Whitepaper research extension.
+
+No independent physical-device acceptance,
+production readiness, public network launch,
+token issuance or economic activation is claimed.
+
 ## WVP 0.6.0 - Commit-bound source verification
 
 - Added complete source archive content verification.

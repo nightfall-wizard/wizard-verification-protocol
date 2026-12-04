@@ -73,3 +73,14 @@ Gate 6 remains BLOCKED.
 
 No mainnet, monetary rewards, token issuance
 or economic activation is authorized.
+
+
+## Successor research
+
+AUNEYA v2.3 adds recipient-side bounded quorum
+certificate catch-up with external floor commitments.
+
+See AUNEYA-QUORUM-CATCHUP-V2.3.md.
+
+Witness signing-state migration remains a separate
+engineering requirement.

@@ -912,3 +912,25 @@ commitment without changing WVP release identity.
 
 The v2 research track does not alter genesis,
 emission, economic or legal activation rules.
+
+
+## v2.3 research extension - Recipient catch-up
+
+The protocol research now includes a recipient-side
+monotonic checkpoint position and atomic admission
+of bounded contiguous v2.0 quorum certificate batches.
+
+Acceptance requires independently supplied expected
+and target floor commitments. The floor binds policy,
+sequence and checkpoint through domain-separated hashing.
+
+This is conditional rollback detection, not a proof
+of distributed rollback immunity.
+
+Independent physical retention, authenticated remote
+receipts, signer lifecycle management and independent
+validation remain outstanding.
+
+Reference: AUNEYA-QUORUM-CATCHUP-V2.3.md.
+
+No production or economic activation.

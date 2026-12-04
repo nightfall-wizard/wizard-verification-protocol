@@ -127,3 +127,22 @@ is asserted.
 
 No token issuance, mainnet, value transfer, rewards,
 economic activation or legal clearance is authorized.
+
+
+## v2.3 recipient catch-up field-trial extension
+
+A recipient can verify and atomically admit multiple
+contiguous v2.0 quorum certificates against external
+old and target floor commitments.
+
+The real-device experiment must independently retain
+the old and latest accepted floors, restore an older
+recipient database and demonstrate rejection relative
+to the correctly retained external floor.
+
+Local tests do not establish device independence.
+
+See AUNEYA-QUORUM-CATCHUP-V2.3.md.
+
+Gate 3 remains PARTIALLY IMPLEMENTED.
+No mainnet or economic activation.

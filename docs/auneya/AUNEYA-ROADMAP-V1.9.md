@@ -713,3 +713,23 @@ liveness, Sybil resistance or public networking.
 
 Existing research gates and production blockers
 remain unchanged.
+
+
+## v2.3 - Persistent Quorum Catch-up
+
+Experimental recipient recovery admission provides
+bounded atomic certificate batches, external floor
+binding, contiguous predecessor validation and
+adversarial rollback regression tests.
+
+Remaining: actual independent physical-device trials,
+authenticated external retention, witness signing-state
+migration, remote receipts and independent review.
+
+Gate 3 remains PARTIALLY IMPLEMENTED.
+Gate 4 remains INCOMPLETE.
+Gate 5 remains NOT COMPLETED.
+Gate 6 remains BLOCKED.
+
+See AUNEYA-QUORUM-CATCHUP-V2.3.md.
+No economic activation.
