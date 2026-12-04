@@ -863,3 +863,22 @@ Verification must evolve with them.
 **Vision 2226. Engineering Now.**
 
 **Designed for centuries. Developed at maximum responsible speed.**
+
+## AUNEYA v2.5 - Persistent Keeper Retention
+
+Experimental non-value research.
+
+Authenticated local keeper retention combines
+v2.0 quorum certificates, v2.3 bounded sequential
+admission and v2.4 signed keeper heads.
+
+The implementation verifies externally supplied
+current and target floors and advances the retained
+state using an atomic SQLite transaction.
+
+External retention and independent physical-device
+acceptance remain unproven.
+
+See [v2.5 specification](AUNEYA-PERSISTENT-KEEPER-RETENTION-V2.5.md).
+
+Next dependency: v2.6 challenge-bound responses.
