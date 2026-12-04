@@ -232,6 +232,7 @@ MILESTONES = (
     ('2.1', 'Transactional persistent witness state', 'auneya_state_v21.py', 'AUNEYA-WITNESS-STATE-V2.1.md', 'test_auneya_state_v21.py'),
     ('2.2', 'Cryptographic fork accountability and WVP source bridge', 'auneya_accountability_v22.py', 'AUNEYA-FORK-ACCOUNTABILITY-V2.2.md', 'test_auneya_accountability_v22.py'),
     ('2.3', 'Persistent quorum catch-up and recovery admission', 'auneya_catchup_v23.py', 'AUNEYA-QUORUM-CATCHUP-V2.3.md', 'test_auneya_catchup_v23.py'),
+    ('2.4', 'Signed keeper heads and pinned floor verification', 'auneya_keeper_v24.py', 'AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md', 'test_auneya_keeper_v24.py'),
 )
 
 
@@ -764,6 +765,16 @@ def render(root=ROOT):
         )
 
     lines += [
+        '',
+        '## Contribute to the Provable Web',
+        '',
+        '**Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.',
+        '',
+        'Start with the [contribution guide](CONTRIBUTING.md) and [v2.4 signed keeper tests](tests/test_auneya_keeper_v24.py).',
+        '',
+        'Run `python3 -m unittest discover -s tests -p test_auneya_keeper_v24.py -v` to reproduce the new cryptographic research.',
+        '',
+        'Independent contributions are welcome. Final integration authority remains with nightfall-wizard.',
         '',
         '## Roadmap and research gates',
         '',

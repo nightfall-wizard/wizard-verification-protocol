@@ -77,7 +77,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [always-current release](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published research preview | **[auneya-v1.5.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v1.5.0)** · distinct from WVP |
-| AUNEYA research implementation | **v2.3** · [latest research specification](docs/auneya/AUNEYA-QUORUM-CATCHUP-V2.3.md); not a published v2.3 release |
+| AUNEYA research implementation | **v2.4** · [latest research specification](docs/auneya/AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md); not a published v2.4 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-11-30T18:30:04Z UTC; this snapshot is not real-time.
@@ -141,6 +141,17 @@ Each row links to committed source, an engineering document and an adversarial t
 | v2.1 | Transactional persistent witness state | [code](tools/auneya/auneya_state_v21.py) · [spec](docs/auneya/AUNEYA-WITNESS-STATE-V2.1.md) · [tests](tests/test_auneya_state_v21.py) |
 | v2.2 | Cryptographic fork accountability and WVP source bridge | [code](tools/auneya/auneya_accountability_v22.py) · [spec](docs/auneya/AUNEYA-FORK-ACCOUNTABILITY-V2.2.md) · [tests](tests/test_auneya_accountability_v22.py) |
 | v2.3 | Persistent quorum catch-up and recovery admission | [code](tools/auneya/auneya_catchup_v23.py) · [spec](docs/auneya/AUNEYA-QUORUM-CATCHUP-V2.3.md) · [tests](tests/test_auneya_catchup_v23.py) |
+| v2.4 | Signed keeper heads and pinned floor verification | [code](tools/auneya/auneya_keeper_v24.py) · [spec](docs/auneya/AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md) · [tests](tests/test_auneya_keeper_v24.py) |
+
+## Contribute to the Provable Web
+
+**Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.
+
+Start with the [contribution guide](CONTRIBUTING.md) and [v2.4 signed keeper tests](tests/test_auneya_keeper_v24.py).
+
+Run `python3 -m unittest discover -s tests -p test_auneya_keeper_v24.py -v` to reproduce the new cryptographic research.
+
+Independent contributions are welcome. Final integration authority remains with nightfall-wizard.
 
 ## Roadmap and research gates
 
