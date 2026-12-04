@@ -146,3 +146,21 @@ See AUNEYA-QUORUM-CATCHUP-V2.3.md.
 
 Gate 3 remains PARTIALLY IMPLEMENTED.
 No mainnet or economic activation.
+
+<!-- ACCELERATED-EVOLUTION:START -->
+## Accelerated Evolution dependency
+
+The [Accelerated Evolution Roadmap](AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md)
+requires genuine independent witness retention.
+
+Development speed does not replace independent physical-device
+acceptance evidence.
+
+Local simulations, test keys and multiple local databases
+cannot establish physical or operator independence.
+
+Existing Gate 3 acceptance requirements remain binding.
+
+No independent device acceptance or economic activation
+is established by this strategic extension.
+<!-- ACCELERATED-EVOLUTION:END -->

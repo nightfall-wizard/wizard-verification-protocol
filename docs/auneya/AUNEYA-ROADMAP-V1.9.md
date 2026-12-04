@@ -733,3 +733,42 @@ Gate 6 remains BLOCKED.
 
 See AUNEYA-QUORUM-CATCHUP-V2.3.md.
 No economic activation.
+
+<!-- ACCELERATED-EVOLUTION:START -->
+## Strategic direction: Accelerated Evolution
+
+The canonical long-term development direction is:
+
+[Accelerated Evolution Roadmap - Vision 2226, Engineering Now](AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md).
+
+The long-horizon scenario analysis identifies enduring
+verification requirements.
+
+It does not schedule development in future calendar years.
+
+Engineering begins as soon as dependencies permit.
+
+Independent workstreams may proceed in parallel.
+
+The proposed research sequence is:
+
+- v2.4-v2.19: authenticated witness infrastructure.
+- v2.20-v2.35: verifiable autonomous action.
+- v3.0-v4.0: autonomous execution and coordination.
+- v5.0-v6.0: universal evidence and physical verification.
+- v7.0-v8.0: infrastructure and cross-domain verification.
+- v9.0-v10.0: resilient universal verification architecture.
+
+These targets are not implementation claims.
+
+Existing Gates 1-6 remain binding.
+
+Additional autonomy Gates 7-12 require their own evidence.
+
+No gate is closed by this strategic extension.
+
+Independent device evidence, independent reproduction
+and external security review remain mandatory.
+
+No production or economic activation.
+<!-- ACCELERATED-EVOLUTION:END -->

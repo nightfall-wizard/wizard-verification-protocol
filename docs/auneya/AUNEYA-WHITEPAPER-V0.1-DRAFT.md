@@ -934,3 +934,41 @@ validation remain outstanding.
 Reference: AUNEYA-QUORUM-CATCHUP-V2.3.md.
 
 No production or economic activation.
+
+<!-- ACCELERATED-EVOLUTION:START -->
+## Strategic architecture extension: Accelerated Evolution
+
+The proposed long-term architecture separates planning,
+authorization, execution, evidence, verification and governance.
+
+Intelligence models are replaceable components.
+
+Autonomous systems operate within explicit delegated authority.
+
+WVP verifies technical evidence and its limitations.
+
+AUNEYA researches authenticated witnesses, persistent trust
+and accountable coordination.
+
+Future evidence interfaces may support digital, physical,
+industrial and scientific domains.
+
+Physical measurements require calibration, provenance,
+uncertainty and independent corroboration.
+
+Biological and medical evidence additionally requires
+consent, privacy and appropriate professional review.
+
+The [Accelerated Evolution Roadmap](AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md)
+defines the planned v2.4-v2.35 research sequence and major
+architecture targets v3.0-v10.0.
+
+Vision 2226 is a scenario horizon, not a development deadline.
+
+This whitepaper remains an unratified research draft.
+
+No future capability or production readiness is established
+by this strategic extension.
+
+No economic activation.
+<!-- ACCELERATED-EVOLUTION:END -->

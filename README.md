@@ -13,6 +13,55 @@
 **AUNEYA** researches a phone-first witness protocol for lawful public digital evidence.
 WVP is its verification core; AUNEYA is the proposed network layer, not an already operating public network.
 
+## Strategic roadmap: Vision 2226 - Engineering Now
+
+**THE PROVABLE WEB → THE PROVABLE AUTONOMY → THE PROVABLE CIVILIZATION**
+
+> The next fundamental transformation is not more intelligence,
+> but the ability to turn intelligence into real-world change
+> without continuous human steering.
+
+**2226 is a strategic analysis horizon, not a development deadline.**
+
+The project develops its verification infrastructure as quickly
+as technically and responsibly possible, without artificial
+waiting periods or dependencies on hypothetical future eras.
+
+| Strategic generation | Engineering objective |
+| --- | --- |
+| I | Verifiable Information |
+| II | Verifiable Trust |
+| III | Verifiable Action |
+| IV | Verifiable Autonomy |
+| V | Verifiable Coordination |
+| VI | Universal Evidence Interoperability |
+| VII | Verifiable Physical and Biological Evidence |
+| VIII | The Provable Civilization |
+
+| Development track | Architecture target |
+| --- | --- |
+| v2.4-v2.19 | Authenticated witness infrastructure |
+| v2.20-v2.35 | Verifiable autonomous action |
+| v3.0-v4.0 | Autonomous execution and coordination |
+| v5.0-v6.0 | Universal evidence and physical verification |
+| v7.0-v8.0 | Infrastructure and cross-domain verification |
+| v9.0-v10.0 | Resilient and universal verification architecture |
+
+WVP provides technical evidence verification.
+
+AUNEYA researches authenticated witnesses, persistent trust
+and accountable coordination.
+
+The architectural objective is technology-independent verification
+of lawful information, authorized actions and observable change.
+
+**Roadmap targets are not implementation evidence.**
+
+Existing research gates, independent validation requirements,
+human authority, privacy and economic restrictions remain binding.
+
+**[Complete Accelerated Evolution Roadmap and Manifest](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md)**
+
 ## Project independence and governance
 
 **WVP/AUNEYA is an independent project led by nightfall-wizard.**
@@ -151,6 +200,7 @@ The README checker validates traceability and freshness against the checked-in r
 
 ## Canonical project documents
 
+- [Accelerated Evolution Roadmap](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) - Vision 2226, Engineering Now; strategic research targets.
 - [Protocol Charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) — purpose, legal and economic boundaries.
 - [AUNEYA technical whitepaper v0.1 DRAFT](docs/auneya/AUNEYA-WHITEPAPER-V0.1-DRAFT.md) — research, **not** final protocol approval.
 - [AUNEYA engineering roadmap v1.9](docs/auneya/AUNEYA-ROADMAP-V1.9.md) — six gates and remaining work.

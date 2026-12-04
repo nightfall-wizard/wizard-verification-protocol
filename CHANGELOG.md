@@ -1,6 +1,30 @@
 
 # Changelog
 
+## Strategic Manifest - Vision 2226, Engineering Now
+
+- Established the Accelerated Evolution Roadmap.
+- Defined the long-horizon Provable Civilization vision.
+- Explicitly separated scenario horizons from engineering schedules.
+- Established dependency-driven maximum responsible development speed.
+- Defined 32 planned AUNEYA 2.x research milestones.
+- Defined eight major architecture targets v3.0-v10.0.
+- Added six proposed autonomy acceptance gates.
+- Integrated ten long-term application domains.
+- Established independent authorization and evidence principles.
+- Added physical measurement and biological privacy boundaries.
+- Added cryptographic agility and long-term renewability principles.
+- Defined controlled autonomous repository engineering as a target.
+- Integrated the generated README, charter, whitepaper and roadmap.
+- Added strategic documentation regression coverage.
+
+Documentation and strategic governance extension only.
+
+No research capability or published release version is advanced.
+
+No independent device acceptance, production readiness,
+autonomous agent activation or economic activation is claimed.
+
 ## AUNEYA v2.3 - Persistent Quorum Catch-up
 
 Research implementation; not a published release.
