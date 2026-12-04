@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">AUNEYA — Powered by WVP</title>
+<desc id="desc">The architecture of a provable civilization. Vision 2226, engineering now. AUNEYA witness research and WVP verification core.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030915"/><stop offset="1" stop-color="#0a2234"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#12769a" stop-opacity=".35"/><stop offset="1" stop-color="#07101e" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#fff1bb"/><stop offset=".45" stop-color="#e4b66a"/><stop offset="1" stop-color="#9d622b"/></linearGradient>
+  <linearGradient id="cyan"><stop stop-color="#2290b4"/><stop offset=".5" stop-color="#c4faff"/><stop offset="1" stop-color="#2290b4"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#87c5d8" stroke-opacity=".065"/></pattern>
+</defs>
+<rect width="1200" height="480" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="478" rx="17" fill="url(#grid)" stroke="#335164"/>
+<ellipse cx="912" cy="205" rx="285" ry="215" fill="url(#halo)"/>
+<g fill="#a6d9e8" opacity=".55"><circle cx="30" cy="12" r="1.4"/><circle cx="167" cy="85" r="0.6"/><circle cx="304" cy="158" r="0.6"/><circle cx="441" cy="231" r="0.6"/><circle cx="578" cy="304" r="0.6"/><circle cx="715" cy="377" r="0.6"/><circle cx="852" cy="70" r="0.6"/><circle cx="989" cy="143" r="0.6"/><circle cx="1126" cy="216" r="0.6"/><circle cx="123" cy="289" r="1.4"/><circle cx="260" cy="362" r="0.6"/><circle cx="397" cy="55" r="0.6"/><circle cx="534" cy="128" r="0.6"/><circle cx="671" cy="201" r="0.6"/><circle cx="808" cy="274" r="0.6"/><circle cx="945" cy="347" r="0.6"/><circle cx="1082" cy="40" r="0.6"/><circle cx="79" cy="113" r="0.6"/><circle cx="216" cy="186" r="1.4"/><circle cx="353" cy="259" r="0.6"/><circle cx="490" cy="332" r="0.6"/><circle cx="627" cy="25" r="0.6"/><circle cx="764" cy="98" r="0.6"/><circle cx="901" cy="171" r="0.6"/><circle cx="1038" cy="244" r="0.6"/><circle cx="35" cy="317" r="0.6"/><circle cx="172" cy="390" r="0.6"/><circle cx="309" cy="83" r="1.4"/><circle cx="446" cy="156" r="0.6"/><circle cx="583" cy="229" r="0.6"/><circle cx="720" cy="302" r="0.6"/><circle cx="857" cy="375" r="0.6"/><circle cx="994" cy="68" r="0.6"/><circle cx="1131" cy="141" r="0.6"/><circle cx="128" cy="214" r="0.6"/><circle cx="265" cy="287" r="0.6"/><circle cx="402" cy="360" r="1.4"/><circle cx="539" cy="53" r="0.6"/><circle cx="676" cy="126" r="0.6"/><circle cx="813" cy="199" r="0.6"/><circle cx="950" cy="272" r="0.6"/><circle cx="1087" cy="345" r="0.6"/><circle cx="84" cy="38" r="0.6"/><circle cx="221" cy="111" r="0.6"/><circle cx="358" cy="184" r="0.6"/><circle cx="495" cy="257" r="1.4"/><circle cx="632" cy="330" r="0.6"/><circle cx="769" cy="23" r="0.6"/><circle cx="906" cy="96" r="0.6"/><circle cx="1043" cy="169" r="0.6"/><circle cx="40" cy="242" r="0.6"/><circle cx="177" cy="315" r="0.6"/><circle cx="314" cy="388" r="0.6"/><circle cx="451" cy="81" r="0.6"/><circle cx="588" cy="154" r="1.4"/><circle cx="725" cy="227" r="0.6"/><circle cx="862" cy="300" r="0.6"/><circle cx="999" cy="373" r="0.6"/><circle cx="1136" cy="66" r="0.6"/><circle cx="133" cy="139" r="0.6"/><circle cx="270" cy="212" r="0.6"/><circle cx="407" cy="285" r="0.6"/><circle cx="544" cy="358" r="0.6"/><circle cx="681" cy="51" r="1.4"/><circle cx="818" cy="124" r="0.6"/><circle cx="955" cy="197" r="0.6"/><circle cx="1092" cy="270" r="0.6"/><circle cx="89" cy="343" r="0.6"/><circle cx="226" cy="36" r="0.6"/><circle cx="363" cy="109" r="0.6"/><circle cx="500" cy="182" r="0.6"/><circle cx="637" cy="255" r="0.6"/><circle cx="774" cy="328" r="1.4"/><circle cx="911" cy="21" r="0.6"/><circle cx="1048" cy="94" r="0.6"/><circle cx="45" cy="167" r="0.6"/><circle cx="182" cy="240" r="0.6"/><circle cx="319" cy="313" r="0.6"/><circle cx="456" cy="386" r="0.6"/><circle cx="593" cy="79" r="0.6"/><circle cx="730" cy="152" r="0.6"/><circle cx="867" cy="225" r="1.4"/><circle cx="1004" cy="298" r="0.6"/><circle cx="1141" cy="371" r="0.6"/><circle cx="138" cy="64" r="0.6"/><circle cx="275" cy="137" r="0.6"/><circle cx="412" cy="210" r="0.6"/><circle cx="549" cy="283" r="0.6"/><circle cx="686" cy="356" r="0.6"/><circle cx="823" cy="49" r="0.6"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <path d="M60 66H128" stroke="#e8ba70" stroke-width="3"/>
+  <text x="142" y="72" fill="#d5b379" font-size="16" letter-spacing="3">INDEPENDENT PROTOCOL RESEARCH</text>
+  <text x="54" y="173" font-size="96" font-weight="700" letter-spacing="7" fill="url(#gold)">AUNEYA</text>
+  <text x="62" y="212" font-size="23" font-weight="700" letter-spacing="6" fill="#9beaf9">POWERED BY WVP</text>
+  <text x="62" y="267" font-size="27" font-weight="700" fill="#f2f6ff">THE ARCHITECTURE OF A</text>
+  <text x="62" y="300" font-size="27" font-weight="700" fill="#f2f6ff">PROVABLE CIVILIZATION</text>
+  <text x="62" y="335" font-size="18" letter-spacing="1" fill="#c0d7e3">Evidence. Trust. Action. Autonomy.</text>
+  <g transform="translate(920 205)">
+    <circle r="149" fill="none" stroke="#4486a3" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle r="127" fill="none" stroke="#3b6b88"/>
+    <circle r="96" fill="none" stroke="#305269"/>
+    <ellipse rx="215" ry="48" transform="rotate(-17)" stroke="url(#gold)" fill="none" stroke-width="2"/>
+    <ellipse rx="215" ry="48" transform="rotate(17)" stroke="url(#cyan)" fill="none" stroke-width="2"/>
+    <path d="M0 -139 L-101 101 L0 48 L101 101 Z" fill="#0a1a2c" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M0 -139 L0 48 M-101 101 L0 -24 L101 101" fill="none" stroke="#c69656" stroke-width="1.5"/>
+    <path d="M0 -47 L40 -24 L40 24 L0 47 L-40 24 L-40 -24 Z M0 -47 V0 L40 -24 M0 0 L-40 -24 M0 0 V47" fill="#134f68" fill-opacity=".8" stroke="url(#cyan)" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="5" fill="#d9fcff"/>
+    <circle cx="-204" cy="-48" r="4" fill="#92e5fa"/><circle cx="203" cy="-50" r="4" fill="#ffe3a2"/>
+  </g>
+  <text x="920" y="375" text-anchor="middle" fill="#e6c283" font-size="20" letter-spacing="4">VISION 2226</text>
+  <text x="920" y="399" text-anchor="middle" fill="#a8d7e5" font-size="15" letter-spacing="3">ENGINEERING NOW</text>
+  <path d="M60 407 H1140" stroke="#416779"/>
+  <text x="62" y="442" fill="#e4be7a" font-size="18" font-weight="700">AUNEYA</text>
+  <text x="165" y="442" fill="#d3e2eb" font-size="16">Witness architecture research</text>
+  <path d="M600 423V452" stroke="#416779"/>
+  <text x="630" y="442" fill="#89eaff" font-size="18" font-weight="700">WVP</text>
+  <text x="692" y="442" fill="#d3e2eb" font-size="16">Technical verification core</text>
+</g>
+</svg>

@@ -684,6 +684,10 @@ def evolution_summary(root):
 def render(root=ROOT):
 
     source, snap = evidence(root)
+    require(root, 'docs/assets/auneya-readme-hero.svg')
+    require(root, 'CONTRIBUTING.md')
+    require(root, 'docs/PROJECT-INDEPENDENCE.md')
+    require(root, 'docs/auneya/AUNEYA-GATE3-DEVICE-ACCEPTANCE.md')
 
     research = MILESTONES[-1][0]
 
@@ -698,14 +702,32 @@ def render(root=ROOT):
     )
 
     lines = [
-        '# Wizard Verification Protocol (WVP) & AUNEYA',
+        '# AUNEYA — Powered by WVP',
+        '',
+        '![AUNEYA — The architecture of a provable civilization; WVP verification core](docs/assets/auneya-readme-hero.svg)',
+        '',
+        '**Independent, open-source protocol research · Vision 2226 — Engineering Now.**',
         '',
         '**Built and maintained by [nightfall-wizard](https://github.com/nightfall-wizard).**',
         '',
         '> No claim without proof. No proof without reproduction. No verification without adversarial testing.',
         '',
-        f'[![Published WVP](https://img.shields.io/github/v/release/{REPO}?include_prereleases=false&label=WVP%20published)]({LATEST})',
+        f'**[WVP {snap["wvp"]}]({p_wvp})** · **[AUNEYA preview {snap["auneya_preview"]}]({p_aun})** · **[AUNEYA research v{research}](docs/auneya/{MILESTONES[-1][3]})**',
+        '',
+        '*Published identities are from the recorded release snapshot below; research is not a published release.*',
         f'[![README truth](https://github.com/{REPO}/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/{REPO}/actions/workflows/readme-truth.yml)',
+        '',
+        '### Explore · Build · Research · Verify',
+        '',
+        '| Discover | Develop | Research | Verify |',
+        '| --- | --- | --- | --- |',
+        '| [Protocol charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) | [Contributor guide](CONTRIBUTING.md) | [Research milestones](#auneya-implemented-research-milestones) | [WVP verification](#wvp-verification-surface) |',
+        '| [Vision 2226](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) | [Local reproduction](#start-and-reproduce-locally-termux) | [Research gates](#roadmap-and-research-gates) | [Release evidence](#release-truth--independent-identities) |',
+        '| [Governance](docs/PROJECT-INDEPENDENCE.md) | [Security reporting](SECURITY.md) | [Gate 3 device acceptance](docs/auneya/AUNEYA-GATE3-DEVICE-ACCEPTANCE.md) | [Source verifier](tools/wvp_source_verify.py) |',
+        '',
+        '**Research only:** no operating public network, no economic activation. Production remains subject to documented gates.',
+        '',
+        'Human sovereignty, consent, revocable authority, privacy and independent verification remain binding.',
         '',
         '## The two-layer vision',
         '',
@@ -726,14 +748,14 @@ def render(root=ROOT):
         '',
         '| Track | Verified status |',
         '| --- | --- |',
-        f'| WVP published stable | **[{snap["wvp"]}]({p_wvp})** · [always-current release]({LATEST}) |',
+        f'| WVP published stable | **[{snap["wvp"]}]({p_wvp})** · [GitHub latest (all release tracks)]({LATEST}) |',
         f'| WVP source package | **`{source}`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |',
         f'| AUNEYA published research preview | **[{snap["auneya_preview"]}]({p_aun})** · distinct from WVP |',
         f'| AUNEYA research implementation | **v{research}** · [latest research specification](docs/auneya/{MILESTONES[-1][3]}); not a published v{research} release |',
         '| AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |',
         '',
         f'*Release API snapshot checked on {snap["observed_utc"]} UTC; this snapshot is not real-time. ',
-        f'The WVP `releases/latest` link is live. Source: [`published release evidence`]({SNAP}).*',
+        f'The repository `releases/latest` link is live but is not a WVP-only selector. Source: [`published release evidence`]({SNAP}).*',
         '<!-- WVP-RELEASE-TRUTH:END -->',
         '',
         '## WVP verification surface',

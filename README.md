@@ -1,11 +1,29 @@
-# Wizard Verification Protocol (WVP) & AUNEYA
+# AUNEYA — Powered by WVP
+
+![AUNEYA — The architecture of a provable civilization; WVP verification core](docs/assets/auneya-readme-hero.svg)
+
+**Independent, open-source protocol research · Vision 2226 — Engineering Now.**
 
 **Built and maintained by [nightfall-wizard](https://github.com/nightfall-wizard).**
 
 > No claim without proof. No proof without reproduction. No verification without adversarial testing.
 
-[![Published WVP](https://img.shields.io/github/v/release/nightfall-wizard/wizard-verification-protocol?include_prereleases=false&label=WVP%20published)](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest)
+**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA preview auneya-v1.5.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v1.5.0)** · **[AUNEYA research v2.4](docs/auneya/AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md)**
+
+*Published identities are from the recorded release snapshot below; research is not a published release.*
 [![README truth](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml)
+
+### Explore · Build · Research · Verify
+
+| Discover | Develop | Research | Verify |
+| --- | --- | --- | --- |
+| [Protocol charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) | [Contributor guide](CONTRIBUTING.md) | [Research milestones](#auneya-implemented-research-milestones) | [WVP verification](#wvp-verification-surface) |
+| [Vision 2226](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) | [Local reproduction](#start-and-reproduce-locally-termux) | [Research gates](#roadmap-and-research-gates) | [Release evidence](#release-truth--independent-identities) |
+| [Governance](docs/PROJECT-INDEPENDENCE.md) | [Security reporting](SECURITY.md) | [Gate 3 device acceptance](docs/auneya/AUNEYA-GATE3-DEVICE-ACCEPTANCE.md) | [Source verifier](tools/wvp_source_verify.py) |
+
+**Research only:** no operating public network, no economic activation. Production remains subject to documented gates.
+
+Human sovereignty, consent, revocable authority, privacy and independent verification remain binding.
 
 ## The two-layer vision
 
@@ -74,14 +92,14 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 
 | Track | Verified status |
 | --- | --- |
-| WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [always-current release](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
+| WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [GitHub latest (all release tracks)](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published research preview | **[auneya-v1.5.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v1.5.0)** · distinct from WVP |
 | AUNEYA research implementation | **v2.4** · [latest research specification](docs/auneya/AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md); not a published v2.4 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-11-30T18:30:04Z UTC; this snapshot is not real-time.
-The WVP `releases/latest` link is live. Source: [`published release evidence`](docs/status/WVP-AUNEYA-PUBLISHED-RELEASES.json).*
+The repository `releases/latest` link is live but is not a WVP-only selector. Source: [`published release evidence`](docs/status/WVP-AUNEYA-PUBLISHED-RELEASES.json).*
 <!-- WVP-RELEASE-TRUTH:END -->
 
 ## WVP verification surface

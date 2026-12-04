@@ -328,5 +328,28 @@ class AcceleratedEvolutionTests(unittest.TestCase):
             )
 
 
+class AuneyaVisualIdentityTests(unittest.TestCase):
+    def test_brand_and_navigation(self):
+        doc = mod.render(ROOT)
+        self.assertTrue(doc.startswith('# AUNEYA — Powered by WVP\n'))
+        self.assertIn('](docs/assets/auneya-readme-hero.svg)', doc)
+        self.assertIn('### Explore · Build · Research · Verify', doc)
+        self.assertIn('Production remains subject to documented gates.', doc)
+        self.assertNotIn('img.shields.io/github/v/release/', doc)
+
+    def test_svg_is_local_and_static(self):
+        import xml.etree.ElementTree as ET
+        path = ROOT / 'docs/assets/auneya-readme-hero.svg'
+        root = ET.parse(path).getroot()
+        self.assertEqual(root.tag, '{http://www.w3.org/2000/svg}svg')
+        for element in root.iter():
+            name = element.tag.rsplit('}', 1)[-1]
+            self.assertNotIn(name, ('script', 'foreignObject', 'image', 'a', 'use'))
+            for key, value in element.attrib.items():
+                self.assertFalse(key.lower().startswith('on'))
+                if 'url(' in value:
+                    self.assertTrue(value.startswith('url(#'))
+
+
 if __name__ == '__main__':
     unittest.main()
