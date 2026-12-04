@@ -157,3 +157,32 @@ The goal is a neutral, open, legally clean trust machine for the AI age.
 ## Independent WVP/AUNEYA governance
 
 WVP/AUNEYA is independently led by nightfall-wizard, not owned, operated or governed by nightfallcoin.org or any external crypto project. See [governance](../PROJECT-INDEPENDENCE.md). The next technical priority is [real-device Gate 3 acceptance](AUNEYA-GATE3-DEVICE-ACCEPTANCE.md). No mainnet or economic activation.
+
+<!-- ACCELERATED-EVOLUTION:START -->
+## Strategic extension: Vision 2226 - Engineering Now
+
+The project researches enduring verification infrastructure
+for increasingly capable and autonomous technological systems.
+
+The year 2226 is a strategic analysis horizon, not an
+engineering deadline.
+
+Development proceeds at maximum responsible speed as
+technical dependencies and acceptance evidence permit.
+
+WVP remains the technical verification core.
+
+AUNEYA remains the phone-first witness and trust architecture.
+
+The long-term objective extends from verifiable information
+toward authorized actions, accountable autonomy and
+technology-independent verification.
+
+Human sovereignty, consent, revocable authority, privacy
+and independent verification remain binding.
+
+See the [Accelerated Evolution Roadmap](AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md).
+
+This extension does not alter genesis, supply, emission,
+legal boundaries or economic activation restrictions.
+<!-- ACCELERATED-EVOLUTION:END -->

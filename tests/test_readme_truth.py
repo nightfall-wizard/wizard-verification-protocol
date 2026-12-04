@@ -145,5 +145,188 @@ class IndependenceTests(unittest.TestCase):
                 self.assertIn(term, data, f)
 
 
+
+
+class AcceleratedEvolutionTests(unittest.TestCase):
+
+    def test_strategic_roadmap_is_prominent(self):
+
+        document = mod.render(ROOT)
+
+        heading = (
+            '## Strategic roadmap: '
+            'Vision 2226 - Engineering Now'
+        )
+
+        self.assertEqual(
+            document.count(heading),
+            1,
+        )
+
+        self.assertLess(
+            document.index(heading),
+            document.index('## Release truth'),
+        )
+
+        self.assertIn(
+            '\n'.join(
+                mod.evolution_summary(ROOT)
+            ),
+            document,
+        )
+
+    def test_research_version_not_advanced(self):
+
+        document = mod.render(ROOT)
+
+        self.assertIn(
+            'AUNEYA research implementation | **v'
+            + mod.MILESTONES[-1][0]
+            + '**',
+            document,
+        )
+
+        self.assertIn(
+            'Roadmap targets are not implementation evidence.',
+            document,
+        )
+
+    def test_scenario_not_development_deadline(self):
+
+        document = (
+            ROOT / mod.EVOLUTION_ROADMAP
+        ).read_text(encoding='utf-8')
+
+        self.assertIn(
+            '2226 is a strategic analysis horizon, '
+            'not a development deadline.',
+            document,
+        )
+
+        self.assertIn(
+            'No milestone is assigned to these calendar periods.',
+            document,
+        )
+
+        self.assertIn(
+            'No artificial waiting periods.',
+            document,
+        )
+
+    def test_missing_roadmap_rejected(self):
+
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+
+            with self.assertRaisesRegex(
+                ValueError,
+                'Missing evidence',
+            ):
+
+                mod.evolution_summary(
+                    Path(directory)
+                )
+
+    def test_damaged_roadmap_rejected(self):
+
+        import tempfile
+
+        original = (
+            ROOT / mod.EVOLUTION_ROADMAP
+        ).read_text(encoding='utf-8')
+
+        cases = (
+            (
+                original.replace(
+                    '<!-- EVOLUTION-README:END -->',
+                    '',
+                ),
+                'markers',
+            ),
+            (
+                original.replace(
+                    '2226 is a strategic analysis horizon, '
+                    'not a development deadline.',
+                    '2226 is a development deadline.',
+                ),
+                'boundary',
+            ),
+            (
+                '\n'.join(
+                    line
+                    for line in original.splitlines()
+                    if not line.startswith('| v2.35 |')
+                ),
+                'milestone sequence',
+            ),
+            (
+                '\n'.join(
+                    line
+                    for line in original.splitlines()
+                    if not line.startswith('| v10.0 |')
+                ),
+                'architecture sequence',
+            ),
+            (
+                original.replace(
+                    '| Gate 12 | Independent autonomy validation | OPEN |',
+                    '| Gate 12 | Independent autonomy validation | COMPLETE |',
+                ),
+                'gate sequence',
+            ),
+        )
+
+        with tempfile.TemporaryDirectory() as directory:
+
+            root = Path(directory)
+
+            target = root / mod.EVOLUTION_ROADMAP
+
+            target.parent.mkdir(
+                parents=True
+            )
+
+            for damaged, message in cases:
+
+                with self.subTest(message=message):
+
+                    self.assertNotEqual(
+                        damaged,
+                        original,
+                    )
+
+                    target.write_text(
+                        damaged,
+                        encoding='utf-8',
+                    )
+
+                    with self.assertRaisesRegex(
+                        ValueError,
+                        message,
+                    ):
+
+                        mod.evolution_summary(root)
+
+    def test_canonical_project_links(self):
+
+        for filename in (
+            'AUNEYA-PROTOCOL-CHARTER.md',
+            'AUNEYA-WHITEPAPER-V0.1-DRAFT.md',
+            'AUNEYA-ROADMAP-V1.9.md',
+            'AUNEYA-GATE3-DEVICE-ACCEPTANCE.md',
+        ):
+
+            content = (
+                ROOT / 'docs/auneya' / filename
+            ).read_text(encoding='utf-8')
+
+            self.assertIn(
+                '(AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md)',
+                content,
+                filename,
+            )
+
+
 if __name__ == '__main__':
     unittest.main()

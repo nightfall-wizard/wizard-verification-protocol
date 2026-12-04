@@ -418,10 +418,13 @@ def refresh_snapshot(root):
 
 def evidence(root):
 
+    evolution_summary(root)
+
     required = (
         'docs/auneya/AUNEYA-PROTOCOL-CHARTER.md',
         'docs/auneya/AUNEYA-WHITEPAPER-V0.1-DRAFT.md',
         'docs/auneya/AUNEYA-ROADMAP-V1.9.md',
+        'docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md',
         'docs/auneya/AUNEYA-EXTERNAL-REPLAY-ANCHORS-V1.9.md',
         'tools/wvp_source_verify.py',
         'tests/test_wvp_source_verify.py',
@@ -584,6 +587,99 @@ def evidence(root):
     return source, snapshot
 
 
+EVOLUTION_ROADMAP = (
+    'docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md'
+)
+
+
+def evolution_summary(root):
+
+    require(root, EVOLUTION_ROADMAP)
+
+    document = (
+        root / EVOLUTION_ROADMAP
+    ).read_text(encoding='utf-8')
+
+    start = '<!-- EVOLUTION-README:START -->'
+    end = '<!-- EVOLUTION-README:END -->'
+
+    if (
+        document.count(start) != 1
+        or document.count(end) != 1
+        or document.index(start) >= document.index(end)
+    ):
+        raise ValueError(
+            'Invalid evolution roadmap markers'
+        )
+
+    summary = document.split(start, 1)[1]
+    summary = summary.split(end, 1)[0].strip()
+
+    if not summary.startswith(
+        '## Strategic roadmap: Vision 2226 - Engineering Now'
+    ):
+        raise ValueError(
+            'Invalid strategic roadmap heading'
+        )
+
+    for phrase in (
+        '2226 is a strategic analysis horizon, not a development deadline.',
+        'Roadmap targets are not implementation evidence.',
+        'Existing research gates',
+        'economic restrictions',
+    ):
+
+        if phrase not in summary:
+            raise ValueError(
+                'Missing strategic boundary: ' + phrase
+            )
+
+    versions = re.findall(
+        r'(?m)^\| v(2\.\d+) \|',
+        document,
+    )
+
+    if versions != [
+        '2.' + str(i)
+        for i in range(4, 36)
+    ]:
+        raise ValueError(
+            'Invalid planned milestone sequence'
+        )
+
+    majors = re.findall(
+        r'(?m)^\| v(\d+\.0) \|',
+        document,
+    )
+
+    if majors != [
+        str(i) + '.0'
+        for i in range(3, 11)
+    ]:
+        raise ValueError(
+            'Invalid major architecture sequence'
+        )
+
+    gates = re.findall(
+        r'(?m)^\| Gate (\d+) \|.*\| OPEN \|$',
+        document,
+    )
+
+    if gates != [
+        str(i)
+        for i in range(7, 13)
+    ]:
+        raise ValueError(
+            'Invalid initial autonomy gate sequence'
+        )
+
+    return summary.splitlines() + [
+        '',
+        '**[Complete Accelerated Evolution Roadmap and Manifest](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md)**',
+        '',
+    ]
+
+
 def render(root=ROOT):
 
     source, snap = evidence(root)
@@ -616,6 +712,7 @@ def render(root=ROOT):
         '**AUNEYA** researches a phone-first witness protocol for lawful public digital evidence. ',
         'WVP is its verification core; AUNEYA is the proposed network layer, not an already operating public network.',
         '',
+        *evolution_summary(root),
         '## Project independence and governance',
         '',
         '**WVP/AUNEYA is an independent project led by nightfall-wizard.**',
@@ -726,6 +823,7 @@ def render(root=ROOT):
         '',
         '## Canonical project documents',
         '',
+        '- [Accelerated Evolution Roadmap](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) - Vision 2226, Engineering Now; strategic research targets.',
         '- [Protocol Charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) — purpose, legal and economic boundaries.',
         '- [AUNEYA technical whitepaper v0.1 DRAFT](docs/auneya/AUNEYA-WHITEPAPER-V0.1-DRAFT.md) — research, **not** final protocol approval.',
         '- [AUNEYA engineering roadmap v1.9](docs/auneya/AUNEYA-ROADMAP-V1.9.md) — six gates and remaining work.',
