@@ -896,3 +896,12 @@ The next engineering dependency is v2.7 authenticated keeper
 quorum. Independent physical-device trials and external
 retention remain mandatory. Existing gates are unchanged.
 No public network or economic activation is authorized.
+
+
+## Paradigm Architect of Autonomous Reality
+
+Additive strategic extension:
+
+[Paradigm Architect Roadmap](AUNEYA-PARADIGM-ARCHITECT-ROADMAP.md)
+
+All existing targets, security boundaries and acceptance gates remain unchanged.
