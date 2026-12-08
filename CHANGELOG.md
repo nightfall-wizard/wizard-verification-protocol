@@ -101,3 +101,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - README evidence registry integration.
 - No change to WVP stable release identity.
 - No production or economic activation.
+
+## AUNEYA v2.6.0
+
+- Authenticated keeper challenge-response component.
+- Persistent atomic single-use challenge journal.
+- Existing v2.4/v2.5 trust integration.
+- Real-signature adversarial regression tests.
+- No network or economic activation.

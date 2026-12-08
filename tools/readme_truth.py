@@ -234,6 +234,7 @@ MILESTONES = (
     ('2.3', 'Persistent quorum catch-up and recovery admission', 'auneya_catchup_v23.py', 'AUNEYA-QUORUM-CATCHUP-V2.3.md', 'test_auneya_catchup_v23.py'),
     ('2.4', 'Signed keeper heads and pinned floor verification', 'auneya_keeper_v24.py', 'AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md', 'test_auneya_keeper_v24.py'),
     ('2.5', 'Persistent authenticated keeper retention', 'auneya_keeper_store_v25.py', 'AUNEYA-PERSISTENT-KEEPER-RETENTION-V2.5.md', 'test_auneya_keeper_store_v25.py'),
+    ('2.6', 'Authenticated keeper challenge responses', 'auneya_keeper_challenge_v26.py', 'AUNEYA-KEEPER-CHALLENGE-V2.6.md', 'test_auneya_keeper_challenge_v26.py'),
 )
 
 
@@ -578,9 +579,7 @@ def evidence(root):
 
     if versions(
         preview[len('auneya-v'):]
-    ) > versions(
-        MILESTONES[-1][0]
-    ):
+    ) > versions(MILESTONES[-1][0] + '.0'):
         raise ValueError(
             'AUNEYA preview newer than documented '
             'research capability'
@@ -691,6 +690,15 @@ def render(root=ROOT):
     require(root, 'docs/auneya/AUNEYA-GATE3-DEVICE-ACCEPTANCE.md')
 
     research = MILESTONES[-1][0]
+    published_capability = (
+        versions(snap['auneya_preview'][len('auneya-v'):])
+        == versions(research + '.0')
+    )
+    release_relation = (
+        'matching published release recorded'
+        if published_capability
+        else 'not a published v' + research + ' release'
+    )
 
     p_wvp = (
         f'https://github.com/{REPO}/'
@@ -713,9 +721,9 @@ def render(root=ROOT):
         '',
         '> No claim without proof. No proof without reproduction. No verification without adversarial testing.',
         '',
-        f'**[WVP {snap["wvp"]}]({p_wvp})** · **[AUNEYA preview {snap["auneya_preview"]}]({p_aun})** · **[AUNEYA research v{research}](docs/auneya/{MILESTONES[-1][3]})**',
+        f'**[WVP {snap["wvp"]}]({p_wvp})** · **[AUNEYA release {snap["auneya_preview"]}]({p_aun})** · **[AUNEYA research v{research}](docs/auneya/{MILESTONES[-1][3]})**',
         '',
-        '*Published identities are from the recorded release snapshot below; research is not a published release.*',
+        '*Published identities are from the recorded release snapshot below; source milestones and published releases are tracked independently.*',
         f'[![README truth](https://github.com/{REPO}/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/{REPO}/actions/workflows/readme-truth.yml)',
         '',
         '### Explore · Build · Research · Verify',
@@ -751,8 +759,8 @@ def render(root=ROOT):
         '| --- | --- |',
         f'| WVP published stable | **[{snap["wvp"]}]({p_wvp})** · [GitHub latest (all release tracks)]({LATEST}) |',
         f'| WVP source package | **`{source}`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |',
-        f'| AUNEYA published research preview | **[{snap["auneya_preview"]}]({p_aun})** · distinct from WVP |',
-        f'| AUNEYA research implementation | **v{research}** · [latest research specification](docs/auneya/{MILESTONES[-1][3]}); not a published v{research} release |',
+        f'| AUNEYA published release | **[{snap["auneya_preview"]}]({p_aun})** · distinct from WVP |',
+        f'| AUNEYA research implementation | **v{research}** · [latest research specification](docs/auneya/{MILESTONES[-1][3]}); {release_relation} |',
         '| AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |',
         '',
         f'*Release API snapshot checked on {snap["observed_utc"]} UTC; this snapshot is not real-time. ',
@@ -793,9 +801,9 @@ def render(root=ROOT):
         '',
         '**Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.',
         '',
-        'Start with the [contribution guide](CONTRIBUTING.md) and [v2.5 keeper retention tests](tests/test_auneya_keeper_store_v25.py).',
+        'Start with the [contribution guide](CONTRIBUTING.md) and [v2.6 challenge tests](tests/test_auneya_keeper_challenge_v26.py).',
         '',
-        'Run `python3 -m unittest discover -s tests -p test_auneya_keeper_store_v25.py -v` to reproduce the new cryptographic research.',
+        'Run `python3 -m unittest discover -s tests -p test_auneya_keeper_challenge_v26.py -v` to reproduce the new cryptographic research.',
         '',
         'Independent contributions are welcome. Final integration authority remains with nightfall-wizard.',
         '',
@@ -807,7 +815,7 @@ def render(root=ROOT):
         '| --- | --- |',
         '| 1 · Authenticated peer evidence | Implemented as local research capability (v1.6) |',
         '| 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8); v1.29 controlled mutual TLS research |',
-        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.5 certificate/accountability/catch-up/keeper retention, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
+        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.6 certificate/accountability/catch-up/keeper retention/challenge admission, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
         '| 4 · Public reproducibility | Incomplete: v1.15 ACK and v1.16 full-quorum Node.js cross-language checks implemented as research; v1.18 schema, v1.19 adversarial checks and v1.20 candidate wire profile added; independent replication and normative ratification remain outstanding |',
         '| 5 · External validation | Not completed: real second-device trials, independent cryptographic/privacy/security/legal reviews |',
         '| 6 · Production decision | **BLOCKED** · no automatic network or economic activation |',

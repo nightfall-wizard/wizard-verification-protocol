@@ -1013,3 +1013,17 @@ acceptance remain unproven.
 See [v2.5 specification](AUNEYA-PERSISTENT-KEEPER-RETENTION-V2.5.md).
 
 Next dependency: v2.6 challenge-bound responses.
+
+## AUNEYA v2.6 - Authenticated Keeper Challenge Protocol
+
+Capability 2.6.0 introduces fresh verifier-generated challenges,
+Ed25519 challenge responses over retained v2.5 evidence,
+externally pinned trust context, bounded validity and atomic
+single-use challenge admission.
+
+See [v2.6 specification](AUNEYA-KEEPER-CHALLENGE-V2.6.md).
+
+The next engineering dependency is v2.7 authenticated keeper
+quorum. Independent physical-device trials and external
+retention remain mandatory. Existing gates are unchanged.
+No public network or economic activation is authorized.
