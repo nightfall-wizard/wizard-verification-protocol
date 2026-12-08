@@ -422,6 +422,7 @@ def refresh_snapshot(root):
 def evidence(root):
 
     evolution_summary(root)
+    paradigm_roadmap(root)
 
     required = (
         'docs/auneya/AUNEYA-PROTOCOL-CHARTER.md',
@@ -681,6 +682,39 @@ def evolution_summary(root):
     ]
 
 
+PARADIGM_ROADMAP = (
+    'docs/auneya/AUNEYA-PARADIGM-ARCHITECT-ROADMAP.md'
+)
+
+
+def paradigm_roadmap(root):
+    """Render the complete strategic extension without duplicating its source."""
+    require(root, PARADIGM_ROADMAP)
+    document = (root / PARADIGM_ROADMAP).read_text(encoding='utf-8')
+    source = document.rstrip().splitlines()
+
+    if source[:2] != [
+        '# WVP / AUNEYA',
+        '# Paradigm Architect of Autonomous Reality',
+    ]:
+        raise ValueError('Invalid paradigm roadmap heading')
+
+    # Preserve the full document body, adjusting only heading hierarchy.
+    body = [
+        re.sub(r'^(#{2,3})(?= )', r'\1#', line)
+        for line in source[2:]
+    ]
+
+    return [
+        '## Paradigm Architect of Autonomous Reality',
+        '',
+        'Full strategic roadmap for WVP/AUNEYA, synchronized from the '
+        '[canonical Paradigm Architect Roadmap](' + PARADIGM_ROADMAP + ').',
+        *body,
+        '',
+    ]
+
+
 def render(root=ROOT):
 
     source, snap = evidence(root)
@@ -733,6 +767,7 @@ def render(root=ROOT):
         '| [Protocol charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) | [Contributor guide](CONTRIBUTING.md) | [Research milestones](#auneya-implemented-research-milestones) | [WVP verification](#wvp-verification-surface) |',
         '| [Vision 2226](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) | [Local reproduction](#start-and-reproduce-locally-termux) | [Research gates](#roadmap-and-research-gates) | [Release evidence](#release-truth--independent-identities) |',
         '| [Governance](docs/PROJECT-INDEPENDENCE.md) | [Security reporting](SECURITY.md) | [Gate 3 device acceptance](docs/auneya/AUNEYA-GATE3-DEVICE-ACCEPTANCE.md) | [Source verifier](tools/wvp_source_verify.py) |',
+        '| [Paradigm Architect](#paradigm-architect-of-autonomous-reality) | [Autonomous engineering](#6-first-controlled-application) | [Research objectives](#7-additional-research-and-engineering-objectives) | [Evidence and release policy](#13-evidence-and-release-policy) |',
         '',
         '**Research only:** no operating public network, no economic activation. Production remains subject to documented gates.',
         '',
@@ -745,6 +780,7 @@ def render(root=ROOT):
         'WVP is its verification core; AUNEYA is the proposed network layer, not an already operating public network.',
         '',
         *evolution_summary(root),
+        *paradigm_roadmap(root),
         '## Project independence and governance',
         '',
         '**WVP/AUNEYA is an independent project led by nightfall-wizard.**',
@@ -866,6 +902,7 @@ def render(root=ROOT):
         '',
         '## Canonical project documents',
         '',
+        '- [Paradigm Architect Roadmap](docs/auneya/AUNEYA-PARADIGM-ARCHITECT-ROADMAP.md) — complete Autonomous Reality architecture and strategic horizon.',
         '- [Accelerated Evolution Roadmap](docs/auneya/AUNEYA-ACCELERATED-EVOLUTION-ROADMAP.md) - Vision 2226, Engineering Now; strategic research targets.',
         '- [Protocol Charter](docs/auneya/AUNEYA-PROTOCOL-CHARTER.md) — purpose, legal and economic boundaries.',
         '- [AUNEYA technical whitepaper v0.1 DRAFT](docs/auneya/AUNEYA-WHITEPAPER-V0.1-DRAFT.md) — research, **not** final protocol approval.',

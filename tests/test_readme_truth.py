@@ -351,5 +351,34 @@ class AuneyaVisualIdentityTests(unittest.TestCase):
                     self.assertTrue(value.startswith('url(#'))
 
 
+class ParadigmRoadmapTests(unittest.TestCase):
+
+    def test_complete_paradigm_roadmap_is_embedded(self):
+        source = (ROOT / mod.PARADIGM_ROADMAP).read_text(
+            encoding='utf-8'
+        ).rstrip().splitlines()
+        document = mod.render(ROOT)
+        heading = '## Paradigm Architect of Autonomous Reality'
+        start = document.index(heading + '\n')
+        end = document.index('## Project independence and governance', start)
+        section = document[start:end]
+        self.assertEqual(document.count(heading + '\n'), 1)
+        self.assertLess(start, document.index('## Release truth'))
+        expected = '\n'.join(
+            ('#' + line if line.startswith(('## ', '### ')) else line).rstrip()
+            for line in source[2:]
+        )
+        self.assertTrue(section.endswith(expected + '\n\n'))
+        self.assertIn('[canonical Paradigm Architect Roadmap]('
+                      + mod.PARADIGM_ROADMAP + ')', section)
+
+    def test_missing_paradigm_roadmap_is_rejected(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(ValueError, 'Missing evidence'):
+                mod.paradigm_roadmap(Path(directory))
+
+
 if __name__ == '__main__':
     unittest.main()
