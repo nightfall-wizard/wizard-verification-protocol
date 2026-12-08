@@ -905,3 +905,25 @@ Additive strategic extension:
 [Paradigm Architect Roadmap](AUNEYA-PARADIGM-ARCHITECT-ROADMAP.md)
 
 All existing targets, security boundaries and acceptance gates remain unchanged.
+
+
+## AUNEYA v2.7 - Authenticated Keeper Quorum
+
+The v2.7 capability extends authenticated persistent
+keeper responses with independently pinned quorum policies,
+distinct keeper identity verification and group-bound
+challenge derivation.
+
+A quorum is accepted only when every supplied response
+is valid and the required distinct threshold is satisfied.
+
+Successful admission consumes the persisted group challenge
+atomically. Incomplete or invalid groups cannot consume it.
+
+See [v2.7 protocol specification](AUNEYA-KEEPER-QUORUM-V2.7.md).
+
+The next architectural dependency is authenticated
+recipient recovery (v2.8).
+
+Independent physical-device acceptance, production and
+economic activation gates remain unchanged.
