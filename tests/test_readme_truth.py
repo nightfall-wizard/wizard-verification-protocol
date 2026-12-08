@@ -337,6 +337,32 @@ class AuneyaVisualIdentityTests(unittest.TestCase):
         self.assertIn('Production remains subject to documented gates.', doc)
         self.assertNotIn('img.shields.io/github/v/release/', doc)
 
+    def test_visual_identity_reflects_canonical_paradigm_objective(self):
+        import xml.etree.ElementTree as ET
+
+        doc = mod.render(ROOT)
+        svg = ET.parse(ROOT / 'docs/assets/auneya-readme-hero.svg')
+        visible = ' '.join(
+            node.text or ''
+            for node in svg.getroot().iter('{http://www.w3.org/2000/svg}text')
+        )
+        for phrase in (
+            'ARCHITECTING', 'AUTONOMOUS REALITY',
+            'STRATEGIC OBJECTIVE: PARADIGM ARCHITECT',
+            'VISION 2226', 'CONSCIOUS EVOLUTION', 'ENGINEERING NOW',
+            'POWERED BY WVP', 'EVOLUTION',
+            'Witness architecture research', 'Technical verification core',
+        ):
+            self.assertIn(phrase, visible)
+        self.assertIn(
+            'strategic objective: Paradigm Architect; Vision 2226', doc
+        )
+        self.assertIn(
+            '**Strategic objective:** [Paradigm Architect of Autonomous Reality]'
+            '(#paradigm-architect-of-autonomous-reality)', doc
+        )
+        self.assertIn('**Research only:**', doc)
+
     def test_svg_is_local_and_static(self):
         import xml.etree.ElementTree as ET
         path = ROOT / 'docs/assets/auneya-readme-hero.svg'
