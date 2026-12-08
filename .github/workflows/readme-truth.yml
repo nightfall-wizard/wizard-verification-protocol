@@ -41,6 +41,11 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_auneya_keeper_store_v25.py' -v
           python3 -m unittest discover -s tests -p 'test_auneya_keeper_challenge_v26.py' -v
 
+      - name: AUNEYA authenticated keeper quorum
+        run: |
+          openssl version
+          python3 -m unittest discover -s tests -p 'test_auneya_keeper_quorum_v27.py' -v
+
       - name: WVP source verification conformance
         run: |
           python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v

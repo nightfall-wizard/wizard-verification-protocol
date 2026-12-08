@@ -235,6 +235,7 @@ MILESTONES = (
     ('2.4', 'Signed keeper heads and pinned floor verification', 'auneya_keeper_v24.py', 'AUNEYA-SIGNED-KEEPER-HEADS-V2.4.md', 'test_auneya_keeper_v24.py'),
     ('2.5', 'Persistent authenticated keeper retention', 'auneya_keeper_store_v25.py', 'AUNEYA-PERSISTENT-KEEPER-RETENTION-V2.5.md', 'test_auneya_keeper_store_v25.py'),
     ('2.6', 'Authenticated keeper challenge responses', 'auneya_keeper_challenge_v26.py', 'AUNEYA-KEEPER-CHALLENGE-V2.6.md', 'test_auneya_keeper_challenge_v26.py'),
+    ('2.7', 'Authenticated keeper quorum', 'auneya_keeper_quorum_v27.py', 'AUNEYA-KEEPER-QUORUM-V2.7.md', 'test_auneya_keeper_quorum_v27.py'),
 )
 
 
@@ -839,9 +840,9 @@ def render(root=ROOT):
         '',
         '**Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.',
         '',
-        'Start with the [contribution guide](CONTRIBUTING.md) and [v2.6 challenge tests](tests/test_auneya_keeper_challenge_v26.py).',
+        f'Start with the [contribution guide](CONTRIBUTING.md) and [v{research} conformance tests](tests/{MILESTONES[-1][4]}).',
         '',
-        'Run `python3 -m unittest discover -s tests -p test_auneya_keeper_challenge_v26.py -v` to reproduce the new cryptographic research.',
+        f'Run `python3 -m unittest discover -s tests -p {MILESTONES[-1][4]} -v` to reproduce the current cryptographic capability.',
         '',
         'Independent contributions are welcome. Final integration authority remains with nightfall-wizard.',
         '',
@@ -853,7 +854,7 @@ def render(root=ROOT):
         '| --- | --- |',
         '| 1 · Authenticated peer evidence | Implemented as local research capability (v1.6) |',
         '| 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8); v1.29 controlled mutual TLS research |',
-        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.6 certificate/accountability/catch-up/keeper retention/challenge admission, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
+        '| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.7 certificate/accountability/catch-up/keeper retention/challenge admission/authenticated quorum, persistent admission, portable evidence and quorum research; no independently proven remote retention |',
         '| 4 · Public reproducibility | Incomplete: v1.15 ACK and v1.16 full-quorum Node.js cross-language checks implemented as research; v1.18 schema, v1.19 adversarial checks and v1.20 candidate wire profile added; independent replication and normative ratification remain outstanding |',
         '| 5 · External validation | Not completed: real second-device trials, independent cryptographic/privacy/security/legal reviews |',
         '| 6 · Production decision | **BLOCKED** · no automatic network or economic activation |',

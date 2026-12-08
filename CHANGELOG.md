@@ -1,6 +1,21 @@
 
 # Changelog
 
+## AUNEYA v2.7.0 - Authenticated Keeper Quorum
+
+- Independently pinned keeper quorum policies.
+- Domain-separated group challenge derivation.
+- Distinct authenticated keeper identities.
+- Explicit quorum threshold enforcement.
+- Atomic group challenge consumption.
+- Bounded canonical response bundles.
+- Real Ed25519 adversarial conformance tests.
+- Persistent replay and concurrency protection.
+- Dynamic README conformance-test references.
+- WVP source version remains unchanged.
+- Production and economic activation gates remain blocked.
+
+
 ## Strategic Manifest - Vision 2226, Engineering Now
 
 - Established the Accelerated Evolution Roadmap.

@@ -827,3 +827,25 @@ The next engineering dependency is v2.7 authenticated keeper
 quorum. Independent physical-device trials and external
 retention remain mandatory. Existing gates are unchanged.
 No public network or economic activation is authorized.
+
+
+## AUNEYA v2.7 - Authenticated Keeper Quorum
+
+The v2.7 capability extends authenticated persistent
+keeper responses with independently pinned quorum policies,
+distinct keeper identity verification and group-bound
+challenge derivation.
+
+A quorum is accepted only when every supplied response
+is valid and the required distinct threshold is satisfied.
+
+Successful admission consumes the persisted group challenge
+atomically. Incomplete or invalid groups cannot consume it.
+
+See [v2.7 protocol specification](AUNEYA-KEEPER-QUORUM-V2.7.md).
+
+The next architectural dependency is authenticated
+recipient recovery (v2.8).
+
+Independent physical-device acceptance, production and
+economic activation gates remain unchanged.
