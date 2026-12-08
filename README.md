@@ -1,8 +1,10 @@
 # AUNEYA — Powered by WVP
 
-![AUNEYA — The architecture of a provable civilization; WVP verification core](docs/assets/auneya-readme-hero.svg)
+![AUNEYA — Powered by WVP; Architecting Autonomous Reality; strategic objective: Paradigm Architect; Vision 2226 — Conscious Evolution](docs/assets/auneya-readme-hero.svg)
 
 **Independent, open-source protocol research · Vision 2226 — Engineering Now.**
+
+**Strategic objective:** [Paradigm Architect of Autonomous Reality](#paradigm-architect-of-autonomous-reality) · Toward Conscious Evolution.
 
 **Built and maintained by [nightfall-wizard](https://github.com/nightfall-wizard).**
 
