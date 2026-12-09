@@ -219,3 +219,15 @@ recipient recovery (v2.8).
 
 Independent physical-device acceptance, production and
 economic activation gates remain unchanged.
+
+## AUNEYA v2.8 - Authenticated Recipient Recovery
+
+The recipient recovery capability binds an
+externally authorized target floor to fresh
+keeper quorum evidence and verifies a contiguous
+certificate batch before atomic admission.
+
+Real separately controlled devices and external
+floor retention remain required for Gate 3.
+
+See [v2.8 specification](AUNEYA-RECIPIENT-RECOVERY-V2.8.md).

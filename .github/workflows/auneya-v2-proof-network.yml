@@ -56,3 +56,7 @@ jobs:
         run: |
           python3 tools/readme_truth.py --check
           python3 -m unittest discover -s tests -p test_readme_truth.py -v
+
+      - name: Version 2.8 authenticated recipient recovery
+        run: |
+          python3 -m unittest discover -s tests -p test_auneya_recipient_recovery_v28.py -v

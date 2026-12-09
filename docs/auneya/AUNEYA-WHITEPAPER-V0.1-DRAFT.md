@@ -1049,3 +1049,16 @@ recipient recovery (v2.8).
 
 Independent physical-device acceptance, production and
 economic activation gates remain unchanged.
+
+## AUNEYA v2.8 - Authenticated Recipient Recovery
+
+Authenticated keeper quorum evidence is combined
+with contiguous recipient certificate verification.
+
+Recipient advancement and single-use challenge
+consumption occur in one local atomic transaction.
+
+See [v2.8 specification](AUNEYA-RECIPIENT-RECOVERY-V2.8.md).
+
+Independent-device and external-retention
+requirements remain unchanged.

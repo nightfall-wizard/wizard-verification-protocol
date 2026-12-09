@@ -927,3 +927,15 @@ recipient recovery (v2.8).
 
 Independent physical-device acceptance, production and
 economic activation gates remain unchanged.
+
+## v2.8 implementation traceability
+
+Authenticated recipient recovery is implemented
+through the v2.8 source, specification and
+adversarial regression suite.
+
+See [v2.8 specification](AUNEYA-RECIPIENT-RECOVERY-V2.8.md).
+
+The next architectural dependency is portable
+recovery bundles (v2.9). Existing independent
+acceptance requirements remain binding.
