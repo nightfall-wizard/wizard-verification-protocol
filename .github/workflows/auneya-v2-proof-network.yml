@@ -60,3 +60,7 @@ jobs:
       - name: Version 2.8 authenticated recipient recovery
         run: |
           python3 -m unittest discover -s tests -p test_auneya_recipient_recovery_v28.py -v
+
+      - name: Version 2.9 portable recovery bundles
+        run: |
+          python3 -m unittest discover -s tests -p test_auneya_portable_recovery_v29.py -v

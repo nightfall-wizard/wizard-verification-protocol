@@ -1062,3 +1062,24 @@ See [v2.8 specification](AUNEYA-RECIPIENT-RECOVERY-V2.8.md).
 
 Independent-device and external-retention
 requirements remain unchanged.
+
+
+## AUNEYA v2.9 - Portable Recovery Bundles
+
+The v2.9 implementation transports authenticated
+recovery evidence in a bounded canonical document.
+
+Independent policy and quorum pins, previous and
+target floors remain mandatory. Offline verification
+does not modify persistent state. Admission reuses
+the v2.8 atomic recovery transaction and checks the
+transported challenge against the stored challenge.
+
+See [v2.9 specification](AUNEYA-PORTABLE-RECOVERY-V2.9.md).
+
+Independent physical-device validation, external
+retention, independent audit and production and
+economic activation gates remain outstanding.
+
+Next architectural dependency: v2.10 policy
+transition authorization.
