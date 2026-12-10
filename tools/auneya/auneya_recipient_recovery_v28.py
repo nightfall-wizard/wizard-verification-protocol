@@ -215,6 +215,8 @@ def recover(
     nonce,
     responses,
     certificates,
+    *,
+    expected_group=None,
 ):
     validate_context(
         policy, policy_pin, roster, quorum_pin
@@ -258,6 +260,12 @@ def recover(
         group = challenge.decode(
             row[0], quorum.MAX_GROUP
         )
+
+        if expected_group is not None:
+            require(
+                canonical(expected_group) == canonical(group),
+                "Portable bundle challenge mismatch",
+            )
 
         quorum.validate_group(
             group, roster, quorum_pin, now

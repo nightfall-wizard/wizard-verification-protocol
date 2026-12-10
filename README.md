@@ -10,7 +10,7 @@
 
 > No claim without proof. No proof without reproduction. No verification without adversarial testing.
 
-**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.8.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.8.0)** · **[AUNEYA research v2.8](docs/auneya/AUNEYA-RECIPIENT-RECOVERY-V2.8.md)**
+**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.8.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.8.0)** · **[AUNEYA research v2.9](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md)**
 
 *Published identities are from the recorded release snapshot below; source milestones and published releases are tracked independently.*
 [![README truth](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml)
@@ -438,7 +438,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [GitHub latest (all release tracks)](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published release | **[auneya-v2.8.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.8.0)** · distinct from WVP |
-| AUNEYA research implementation | **v2.8** · [latest research specification](docs/auneya/AUNEYA-RECIPIENT-RECOVERY-V2.8.md); matching published release recorded |
+| AUNEYA research implementation | **v2.9** · [latest research specification](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md); not a published v2.9 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-12-09T18:13:56Z UTC; this snapshot is not real-time.
@@ -507,14 +507,15 @@ Each row links to committed source, an engineering document and an adversarial t
 | v2.6 | Authenticated keeper challenge responses | [code](tools/auneya/auneya_keeper_challenge_v26.py) · [spec](docs/auneya/AUNEYA-KEEPER-CHALLENGE-V2.6.md) · [tests](tests/test_auneya_keeper_challenge_v26.py) |
 | v2.7 | Authenticated keeper quorum | [code](tools/auneya/auneya_keeper_quorum_v27.py) · [spec](docs/auneya/AUNEYA-KEEPER-QUORUM-V2.7.md) · [tests](tests/test_auneya_keeper_quorum_v27.py) |
 | v2.8 | Authenticated recipient recovery | [code](tools/auneya/auneya_recipient_recovery_v28.py) · [spec](docs/auneya/AUNEYA-RECIPIENT-RECOVERY-V2.8.md) · [tests](tests/test_auneya_recipient_recovery_v28.py) |
+| v2.9 | Portable recovery bundles | [code](tools/auneya/auneya_portable_recovery_v29.py) · [spec](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md) · [tests](tests/test_auneya_portable_recovery_v29.py) |
 
 ## Contribute to the Provable Web
 
 **Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.
 
-Start with the [contribution guide](CONTRIBUTING.md) and [v2.8 conformance tests](tests/test_auneya_recipient_recovery_v28.py).
+Start with the [contribution guide](CONTRIBUTING.md) and [v2.9 conformance tests](tests/test_auneya_portable_recovery_v29.py).
 
-Run `python3 -m unittest discover -s tests -p test_auneya_recipient_recovery_v28.py -v` to reproduce the current cryptographic capability.
+Run `python3 -m unittest discover -s tests -p test_auneya_portable_recovery_v29.py -v` to reproduce the current cryptographic capability.
 
 Independent contributions are welcome. Final integration authority remains with nightfall-wizard.
 
@@ -526,7 +527,7 @@ Based on the [v1.9 engineering roadmap](docs/auneya/AUNEYA-ROADMAP-V1.9.md):
 | --- | --- |
 | 1 · Authenticated peer evidence | Implemented as local research capability (v1.6) |
 | 2 · Peer transport | Partially implemented: bounded localhost TCP + signed responder receipts (v1.7/v1.8); v1.29 controlled mutual TLS research |
-| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.8 certificate/accountability/catch-up/keeper retention/challenge admission/authenticated quorum/recipient recovery, persistent admission, portable evidence and quorum research; no independently proven remote retention |
+| 3 · External replay anchors | Partially implemented: checkpoints (v1.9), quorum (v1.11), portable capsules (v1.12) signed recipient ACKs (v1.13) and offline history audit (v1.14); v1.25-v1.30 recovery and v2.0-v2.9 certificate/accountability/catch-up/keeper retention/challenge admission/authenticated quorum/recipient recovery/portable recovery bundles, persistent admission, portable evidence and quorum research; no independently proven remote retention |
 | 4 · Public reproducibility | Incomplete: v1.15 ACK and v1.16 full-quorum Node.js cross-language checks implemented as research; v1.18 schema, v1.19 adversarial checks and v1.20 candidate wire profile added; independent replication and normative ratification remain outstanding |
 | 5 · External validation | Not completed: real second-device trials, independent cryptographic/privacy/security/legal reviews |
 | 6 · Production decision | **BLOCKED** · no automatic network or economic activation |
