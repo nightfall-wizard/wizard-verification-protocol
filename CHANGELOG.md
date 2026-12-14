@@ -156,3 +156,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_authenticated_tls_v213.py
 - Tests: tests/test_auneya_accel_v213.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.14.0 - Persistent Offline Outbox
+
+- Specification: docs/auneya/AUNEYA-OFFLINE-OUTBOX-V2.14.md
+- Source: tools/auneya/auneya_offline_outbox_v214.py
+- Tests: tests/test_auneya_accel_v214.py
+- Existing production and economic gates preserved.
