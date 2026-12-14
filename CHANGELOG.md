@@ -212,3 +212,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_mission_contract_v220.py
 - Tests: tests/test_auneya_accel_v220.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.21.0 - Cryptographic Action Authorization
+
+- Source: tools/auneya/auneya_action_auth_v221.py
+- Specification: docs/auneya/AUNEYA-ACTION-AUTH-V2.21.md
+- Tests: tests/test_auneya_action_v221.py
+- Existing independent acceptance gates preserved.

@@ -1004,3 +1004,7 @@ transition authorization.
 ### v2.20 engineering capability
 
 [Machine-Readable Mission Contracts](AUNEYA-MISSION-CONTRACT-V2.20.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.21 engineering capability
+
+[Cryptographic Action Authorization](AUNEYA-ACTION-AUTH-V2.21.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

@@ -249,6 +249,7 @@ MILESTONES = (
     ('2.18', 'Phone-First Resource Profiling', 'auneya_resource_profile_v218.py', 'AUNEYA-RESOURCE-PROFILE-V2.18.md', 'test_auneya_accel_v218.py'),
     ('2.19', 'Integrated Retention Conformance', 'auneya_retention_conformance_v219.py', 'AUNEYA-RETENTION-CONFORMANCE-V2.19.md', 'test_auneya_accel_v219.py'),
     ('2.20', 'Machine-Readable Mission Contracts', 'auneya_mission_contract_v220.py', 'AUNEYA-MISSION-CONTRACT-V2.20.md', 'test_auneya_accel_v220.py'),
+    ('2.21', 'Cryptographic Action Authorization', 'auneya_action_auth_v221.py', 'AUNEYA-ACTION-AUTH-V2.21.md', 'test_auneya_action_v221.py'),
 )
 
 
