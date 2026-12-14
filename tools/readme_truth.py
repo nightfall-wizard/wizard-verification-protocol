@@ -254,6 +254,7 @@ MILESTONES = (
     ('2.23', 'Persistent Task Execution', 'auneya_task_store_v223.py', 'AUNEYA-TASK-STORE-V2.23.md', 'test_auneya_action_v223.py'),
     ('2.24', 'Isolated Action Execution', 'auneya_isolated_action_v224.py', 'AUNEYA-ISOLATED-ACTION-V2.24.md', 'test_auneya_action_v224.py'),
     ('2.25', 'Before-and-After Evidence', 'auneya_state_evidence_v225.py', 'AUNEYA-STATE-EVIDENCE-V2.25.md', 'test_auneya_action_v225.py'),
+    ('2.26', 'Signed Action Receipts', 'auneya_signed_receipt_v226.py', 'AUNEYA-SIGNED-RECEIPT-V2.26.md', 'test_auneya_action_v226.py'),
 )
 
 

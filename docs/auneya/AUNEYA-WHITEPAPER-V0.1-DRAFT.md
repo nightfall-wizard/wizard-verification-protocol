@@ -1147,3 +1147,7 @@ transition authorization.
 ### v2.25 engineering capability
 
 [Before-and-After Evidence](AUNEYA-STATE-EVIDENCE-V2.25.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.26 engineering capability
+
+[Signed Action Receipts](AUNEYA-SIGNED-RECEIPT-V2.26.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

@@ -252,3 +252,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-STATE-EVIDENCE-V2.25.md
 - Tests: tests/test_auneya_action_v225.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.26.0 - Signed Action Receipts
+
+- Source: tools/auneya/auneya_signed_receipt_v226.py
+- Specification: docs/auneya/AUNEYA-SIGNED-RECEIPT-V2.26.md
+- Tests: tests/test_auneya_action_v226.py
+- Existing independent acceptance gates preserved.
