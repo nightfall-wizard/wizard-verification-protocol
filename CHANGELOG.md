@@ -140,3 +140,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_witness_history_v211.py
 - Tests: tests/test_auneya_accel_v211.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.12.0 - Bounded Wire Framing
+
+- Specification: docs/auneya/AUNEYA-WIRE-FRAMING-V2.12.md
+- Source: tools/auneya/auneya_wire_framing_v212.py
+- Tests: tests/test_auneya_accel_v212.py
+- Existing production and economic gates preserved.

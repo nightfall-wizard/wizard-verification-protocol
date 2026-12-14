@@ -1091,3 +1091,7 @@ transition authorization.
 ### v2.11 engineering capability
 
 [Witness History Audit](AUNEYA-WITNESS-HISTORY-V2.11.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.12 engineering capability
+
+[Bounded Wire Framing](AUNEYA-WIRE-FRAMING-V2.12.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
