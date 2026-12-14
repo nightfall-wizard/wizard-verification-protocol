@@ -1040,3 +1040,7 @@ transition authorization.
 ### v2.29 engineering capability
 
 [Controlled Recovery](AUNEYA-CONTROLLED-RECOVERY-V2.29.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.30 engineering capability
+
+[Retry and Reconciliation](AUNEYA-RETRY-RECONCILE-V2.30.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
