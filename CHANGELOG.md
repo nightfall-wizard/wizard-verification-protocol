@@ -292,3 +292,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-RETRY-RECONCILE-V2.30.md
 - Tests: tests/test_auneya_action_v230.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.31.0 - Verifiable Agent Coordination
+
+- Source: tools/auneya/auneya_agent_coordination_v231.py
+- Specification: docs/auneya/AUNEYA-AGENT-COORDINATION-V2.31.md
+- Tests: tests/test_auneya_action_v231.py
+- Existing independent acceptance gates preserved.
