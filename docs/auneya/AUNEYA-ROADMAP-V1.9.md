@@ -905,3 +905,7 @@ economic activation gates remain unchanged.
 ### v2.23 engineering capability
 
 [Persistent Task Execution](AUNEYA-TASK-STORE-V2.23.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.24 engineering capability
+
+[Isolated Action Execution](AUNEYA-ISOLATED-ACTION-V2.24.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

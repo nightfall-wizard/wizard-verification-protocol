@@ -10,7 +10,7 @@
 
 > No claim without proof. No proof without reproduction. No verification without adversarial testing.
 
-**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.20.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.20.0)** · **[AUNEYA research v2.23](docs/auneya/AUNEYA-TASK-STORE-V2.23.md)**
+**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.20.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.20.0)** · **[AUNEYA research v2.24](docs/auneya/AUNEYA-ISOLATED-ACTION-V2.24.md)**
 
 *Published identities are from the recorded release snapshot below; source milestones and published releases are tracked independently.*
 [![README truth](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml)
@@ -438,7 +438,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [GitHub latest (all release tracks)](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published release | **[auneya-v2.20.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.20.0)** · distinct from WVP |
-| AUNEYA research implementation | **v2.23** · [latest research specification](docs/auneya/AUNEYA-TASK-STORE-V2.23.md); not a published v2.23 release |
+| AUNEYA research implementation | **v2.24** · [latest research specification](docs/auneya/AUNEYA-ISOLATED-ACTION-V2.24.md); not a published v2.24 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-12-14T08:39:12Z UTC; this snapshot is not real-time.
@@ -522,14 +522,15 @@ Each row links to committed source, an engineering document and an adversarial t
 | v2.21 | Cryptographic Action Authorization | [code](tools/auneya/auneya_action_auth_v221.py) · [spec](docs/auneya/AUNEYA-ACTION-AUTH-V2.21.md) · [tests](tests/test_auneya_action_v221.py) |
 | v2.22 | Bounded Autonomous Planning | [code](tools/auneya/auneya_bounded_plan_v222.py) · [spec](docs/auneya/AUNEYA-BOUNDED-PLAN-V2.22.md) · [tests](tests/test_auneya_action_v222.py) |
 | v2.23 | Persistent Task Execution | [code](tools/auneya/auneya_task_store_v223.py) · [spec](docs/auneya/AUNEYA-TASK-STORE-V2.23.md) · [tests](tests/test_auneya_action_v223.py) |
+| v2.24 | Isolated Action Execution | [code](tools/auneya/auneya_isolated_action_v224.py) · [spec](docs/auneya/AUNEYA-ISOLATED-ACTION-V2.24.md) · [tests](tests/test_auneya_action_v224.py) |
 
 ## Contribute to the Provable Web
 
 **Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.
 
-Start with the [contribution guide](CONTRIBUTING.md) and [v2.23 conformance tests](tests/test_auneya_action_v223.py).
+Start with the [contribution guide](CONTRIBUTING.md) and [v2.24 conformance tests](tests/test_auneya_action_v224.py).
 
-Run `python3 -m unittest discover -s tests -p test_auneya_action_v223.py -v` to reproduce the current cryptographic capability.
+Run `python3 -m unittest discover -s tests -p test_auneya_action_v224.py -v` to reproduce the current cryptographic capability.
 
 Independent contributions are welcome. Final integration authority remains with nightfall-wizard.
 
