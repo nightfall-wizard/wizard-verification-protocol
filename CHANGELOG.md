@@ -244,3 +244,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-ISOLATED-ACTION-V2.24.md
 - Tests: tests/test_auneya_action_v224.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.25.0 - Before-and-After Evidence
+
+- Source: tools/auneya/auneya_state_evidence_v225.py
+- Specification: docs/auneya/AUNEYA-STATE-EVIDENCE-V2.25.md
+- Tests: tests/test_auneya_action_v225.py
+- Existing independent acceptance gates preserved.
