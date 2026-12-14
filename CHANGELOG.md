@@ -172,3 +172,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_artifact_commitments_v215.py
 - Tests: tests/test_auneya_accel_v215.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.16.0 - Independent Runtime Verification
+
+- Specification: docs/auneya/AUNEYA-RUNTIME-V2.16.md
+- Source: tools/auneya/auneya_runtime_v216.py
+- Tests: tests/test_auneya_accel_v216.py
+- Existing production and economic gates preserved.

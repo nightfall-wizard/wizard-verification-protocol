@@ -1107,3 +1107,7 @@ transition authorization.
 ### v2.15 engineering capability
 
 [Field-Trial Artifact Commitments](AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.16 engineering capability
+
+[Independent Runtime Verification](AUNEYA-RUNTIME-V2.16.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
