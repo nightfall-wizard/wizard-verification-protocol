@@ -945,3 +945,7 @@ economic activation gates remain unchanged.
 ### v2.33 engineering capability
 
 [Evidence-Based Adaptation](AUNEYA-EVIDENCE-ADAPTATION-V2.33.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.34 engineering capability
+
+[Adversarial Autonomy Conformance](AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

@@ -316,3 +316,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-EVIDENCE-ADAPTATION-V2.33.md
 - Tests: tests/test_auneya_action_v233.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.34.0 - Adversarial Autonomy Conformance
+
+- Source: tools/auneya/auneya_autonomy_conformance_v234.py
+- Specification: docs/auneya/AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md
+- Tests: tests/test_auneya_action_v234.py
+- Existing independent acceptance gates preserved.
