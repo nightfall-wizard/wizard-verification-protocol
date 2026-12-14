@@ -1171,3 +1171,7 @@ transition authorization.
 ### v2.31 engineering capability
 
 [Verifiable Agent Coordination](AUNEYA-AGENT-COORDINATION-V2.31.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.32 engineering capability
+
+[Enforceable Resource Budgets](AUNEYA-RESOURCE-BUDGET-V2.32.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

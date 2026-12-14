@@ -260,6 +260,7 @@ MILESTONES = (
     ('2.29', 'Controlled Recovery', 'auneya_controlled_recovery_v229.py', 'AUNEYA-CONTROLLED-RECOVERY-V2.29.md', 'test_auneya_action_v229.py'),
     ('2.30', 'Retry and Reconciliation', 'auneya_retry_reconcile_v230.py', 'AUNEYA-RETRY-RECONCILE-V2.30.md', 'test_auneya_action_v230.py'),
     ('2.31', 'Verifiable Agent Coordination', 'auneya_agent_coordination_v231.py', 'AUNEYA-AGENT-COORDINATION-V2.31.md', 'test_auneya_action_v231.py'),
+    ('2.32', 'Enforceable Resource Budgets', 'auneya_resource_budget_v232.py', 'AUNEYA-RESOURCE-BUDGET-V2.32.md', 'test_auneya_action_v232.py'),
 )
 
 
