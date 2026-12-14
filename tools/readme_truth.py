@@ -263,6 +263,7 @@ MILESTONES = (
     ('2.32', 'Enforceable Resource Budgets', 'auneya_resource_budget_v232.py', 'AUNEYA-RESOURCE-BUDGET-V2.32.md', 'test_auneya_action_v232.py'),
     ('2.33', 'Evidence-Based Adaptation', 'auneya_evidence_adaptation_v233.py', 'AUNEYA-EVIDENCE-ADAPTATION-V2.33.md', 'test_auneya_action_v233.py'),
     ('2.34', 'Adversarial Autonomy Conformance', 'auneya_autonomy_conformance_v234.py', 'AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md', 'test_auneya_action_v234.py'),
+    ('2.35', 'Integrated Mission Conformance', 'auneya_mission_conformance_v235.py', 'AUNEYA-MISSION-CONFORMANCE-V2.35.md', 'test_auneya_action_v235.py'),
 )
 
 
