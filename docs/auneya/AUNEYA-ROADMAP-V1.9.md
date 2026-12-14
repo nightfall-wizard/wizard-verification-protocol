@@ -917,3 +917,7 @@ economic activation gates remain unchanged.
 ### v2.26 engineering capability
 
 [Signed Action Receipts](AUNEYA-SIGNED-RECEIPT-V2.26.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.27 engineering capability
+
+[Independent Outcome Verification](AUNEYA-OUTCOME-VERIFY-V2.27.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
