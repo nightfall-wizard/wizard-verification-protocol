@@ -256,6 +256,7 @@ MILESTONES = (
     ('2.25', 'Before-and-After Evidence', 'auneya_state_evidence_v225.py', 'AUNEYA-STATE-EVIDENCE-V2.25.md', 'test_auneya_action_v225.py'),
     ('2.26', 'Signed Action Receipts', 'auneya_signed_receipt_v226.py', 'AUNEYA-SIGNED-RECEIPT-V2.26.md', 'test_auneya_action_v226.py'),
     ('2.27', 'Independent Outcome Verification', 'auneya_outcome_verify_v227.py', 'AUNEYA-OUTCOME-VERIFY-V2.27.md', 'test_auneya_action_v227.py'),
+    ('2.28', 'Automated Failure Classification', 'auneya_failure_classify_v228.py', 'AUNEYA-FAILURE-CLASSIFY-V2.28.md', 'test_auneya_action_v228.py'),
 )
 
 

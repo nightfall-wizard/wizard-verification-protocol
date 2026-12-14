@@ -1032,3 +1032,7 @@ transition authorization.
 ### v2.27 engineering capability
 
 [Independent Outcome Verification](AUNEYA-OUTCOME-VERIFY-V2.27.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.28 engineering capability
+
+[Automated Failure Classification](AUNEYA-FAILURE-CLASSIFY-V2.28.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

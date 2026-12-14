@@ -268,3 +268,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-OUTCOME-VERIFY-V2.27.md
 - Tests: tests/test_auneya_action_v227.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.28.0 - Automated Failure Classification
+
+- Source: tools/auneya/auneya_failure_classify_v228.py
+- Specification: docs/auneya/AUNEYA-FAILURE-CLASSIFY-V2.28.md
+- Tests: tests/test_auneya_action_v228.py
+- Existing independent acceptance gates preserved.
