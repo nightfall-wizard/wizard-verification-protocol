@@ -1095,3 +1095,7 @@ transition authorization.
 ### v2.12 engineering capability
 
 [Bounded Wire Framing](AUNEYA-WIRE-FRAMING-V2.12.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.13 engineering capability
+
+[Authenticated TLS Transport](AUNEYA-AUTHENTICATED-TLS-V2.13.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.

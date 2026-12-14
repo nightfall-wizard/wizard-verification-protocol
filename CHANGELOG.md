@@ -148,3 +148,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_wire_framing_v212.py
 - Tests: tests/test_auneya_accel_v212.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.13.0 - Authenticated TLS Transport
+
+- Specification: docs/auneya/AUNEYA-AUTHENTICATED-TLS-V2.13.md
+- Source: tools/auneya/auneya_authenticated_tls_v213.py
+- Tests: tests/test_auneya_accel_v213.py
+- Existing production and economic gates preserved.
