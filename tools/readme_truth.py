@@ -239,6 +239,7 @@ MILESTONES = (
     ('2.8', 'Authenticated recipient recovery', 'auneya_recipient_recovery_v28.py', 'AUNEYA-RECIPIENT-RECOVERY-V2.8.md', 'test_auneya_recipient_recovery_v28.py'),
     ('2.9', 'Portable recovery bundles', 'auneya_portable_recovery_v29.py', 'AUNEYA-PORTABLE-RECOVERY-V2.9.md', 'test_auneya_portable_recovery_v29.py'),
     ('2.10', 'Policy Transition Authorization', 'auneya_policy_transition_v210.py', 'AUNEYA-POLICY-TRANSITION-V2.10.md', 'test_auneya_accel_v210.py'),
+    ('2.11', 'Witness History Audit', 'auneya_witness_history_v211.py', 'AUNEYA-WITNESS-HISTORY-V2.11.md', 'test_auneya_accel_v211.py'),
 )
 
 

@@ -132,3 +132,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_policy_transition_v210.py
 - Tests: tests/test_auneya_accel_v210.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.11.0 - Witness History Audit
+
+- Specification: docs/auneya/AUNEYA-WITNESS-HISTORY-V2.11.md
+- Source: tools/auneya/auneya_witness_history_v211.py
+- Tests: tests/test_auneya_accel_v211.py
+- Existing production and economic gates preserved.

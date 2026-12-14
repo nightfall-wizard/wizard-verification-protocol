@@ -964,3 +964,7 @@ transition authorization.
 ### v2.10 engineering capability
 
 [Policy Transition Authorization](AUNEYA-POLICY-TRANSITION-V2.10.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.11 engineering capability
+
+[Witness History Audit](AUNEYA-WITNESS-HISTORY-V2.11.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
