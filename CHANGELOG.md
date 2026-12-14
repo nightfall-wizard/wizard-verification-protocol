@@ -180,3 +180,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_runtime_v216.py
 - Tests: tests/test_auneya_accel_v216.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.17.0 - Differential Adversarial Testing
+
+- Specification: docs/auneya/AUNEYA-DIFFERENTIAL-V2.17.md
+- Source: tools/auneya/auneya_differential_v217.py
+- Tests: tests/test_auneya_accel_v217.py
+- Existing production and economic gates preserved.

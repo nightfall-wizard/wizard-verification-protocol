@@ -245,6 +245,7 @@ MILESTONES = (
     ('2.14', 'Persistent Offline Outbox', 'auneya_offline_outbox_v214.py', 'AUNEYA-OFFLINE-OUTBOX-V2.14.md', 'test_auneya_accel_v214.py'),
     ('2.15', 'Field-Trial Artifact Commitments', 'auneya_artifact_commitments_v215.py', 'AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md', 'test_auneya_accel_v215.py'),
     ('2.16', 'Independent Runtime Verification', 'auneya_runtime_v216.py', 'AUNEYA-RUNTIME-V2.16.md', 'test_auneya_accel_v216.py'),
+    ('2.17', 'Differential Adversarial Testing', 'auneya_differential_v217.py', 'AUNEYA-DIFFERENTIAL-V2.17.md', 'test_auneya_accel_v217.py'),
 )
 
 
