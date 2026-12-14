@@ -243,6 +243,7 @@ MILESTONES = (
     ('2.12', 'Bounded Wire Framing', 'auneya_wire_framing_v212.py', 'AUNEYA-WIRE-FRAMING-V2.12.md', 'test_auneya_accel_v212.py'),
     ('2.13', 'Authenticated TLS Transport', 'auneya_authenticated_tls_v213.py', 'AUNEYA-AUTHENTICATED-TLS-V2.13.md', 'test_auneya_accel_v213.py'),
     ('2.14', 'Persistent Offline Outbox', 'auneya_offline_outbox_v214.py', 'AUNEYA-OFFLINE-OUTBOX-V2.14.md', 'test_auneya_accel_v214.py'),
+    ('2.15', 'Field-Trial Artifact Commitments', 'auneya_artifact_commitments_v215.py', 'AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md', 'test_auneya_accel_v215.py'),
 )
 
 

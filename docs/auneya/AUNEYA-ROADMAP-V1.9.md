@@ -869,3 +869,7 @@ economic activation gates remain unchanged.
 ### v2.14 engineering capability
 
 [Persistent Offline Outbox](AUNEYA-OFFLINE-OUTBOX-V2.14.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.15 engineering capability
+
+[Field-Trial Artifact Commitments](AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.

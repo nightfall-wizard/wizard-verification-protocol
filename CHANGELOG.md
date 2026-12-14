@@ -164,3 +164,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_offline_outbox_v214.py
 - Tests: tests/test_auneya_accel_v214.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.15.0 - Field-Trial Artifact Commitments
+
+- Specification: docs/auneya/AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md
+- Source: tools/auneya/auneya_artifact_commitments_v215.py
+- Tests: tests/test_auneya_accel_v215.py
+- Existing production and economic gates preserved.
