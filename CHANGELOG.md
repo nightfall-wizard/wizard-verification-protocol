@@ -204,3 +204,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_retention_conformance_v219.py
 - Tests: tests/test_auneya_accel_v219.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.20.0 - Machine-Readable Mission Contracts
+
+- Specification: docs/auneya/AUNEYA-MISSION-CONTRACT-V2.20.md
+- Source: tools/auneya/auneya_mission_contract_v220.py
+- Tests: tests/test_auneya_accel_v220.py
+- Existing production and economic gates preserved.

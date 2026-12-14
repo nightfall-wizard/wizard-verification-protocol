@@ -889,3 +889,7 @@ economic activation gates remain unchanged.
 ### v2.19 engineering capability
 
 [Integrated Retention Conformance](AUNEYA-RETENTION-CONFORMANCE-V2.19.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.20 engineering capability
+
+[Machine-Readable Mission Contracts](AUNEYA-MISSION-CONTRACT-V2.20.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
