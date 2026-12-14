@@ -124,3 +124,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Existing v2.4/v2.5 trust integration.
 - Real-signature adversarial regression tests.
 - No network or economic activation.
+
+
+## AUNEYA v2.10.0 - Policy Transition Authorization
+
+- Specification: docs/auneya/AUNEYA-POLICY-TRANSITION-V2.10.md
+- Source: tools/auneya/auneya_policy_transition_v210.py
+- Tests: tests/test_auneya_accel_v210.py
+- Existing production and economic gates preserved.

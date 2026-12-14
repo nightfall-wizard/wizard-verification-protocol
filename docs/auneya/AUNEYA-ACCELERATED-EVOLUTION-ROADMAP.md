@@ -960,3 +960,7 @@ economic activation gates remain outstanding.
 
 Next architectural dependency: v2.10 policy
 transition authorization.
+
+### v2.10 engineering capability
+
+[Policy Transition Authorization](AUNEYA-POLICY-TRANSITION-V2.10.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
