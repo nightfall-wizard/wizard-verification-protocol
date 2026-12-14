@@ -1159,3 +1159,7 @@ transition authorization.
 ### v2.28 engineering capability
 
 [Automated Failure Classification](AUNEYA-FAILURE-CLASSIFY-V2.28.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.29 engineering capability
+
+[Controlled Recovery](AUNEYA-CONTROLLED-RECOVERY-V2.29.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
