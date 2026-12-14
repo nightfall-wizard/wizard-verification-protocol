@@ -10,7 +10,7 @@
 
 > No claim without proof. No proof without reproduction. No verification without adversarial testing.
 
-**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.9.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.9.0)** · **[AUNEYA research v2.9](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md)**
+**[WVP v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · **[AUNEYA release auneya-v2.9.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.9.0)** · **[AUNEYA research v2.20](docs/auneya/AUNEYA-MISSION-CONTRACT-V2.20.md)**
 
 *Published identities are from the recorded release snapshot below; source milestones and published releases are tracked independently.*
 [![README truth](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml/badge.svg)](https://github.com/nightfall-wizard/wizard-verification-protocol/actions/workflows/readme-truth.yml)
@@ -438,7 +438,7 @@ See [independent governance](docs/PROJECT-INDEPENDENCE.md) and [Gate 3 device ac
 | WVP published stable | **[v0.6.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/v0.6.0)** · [GitHub latest (all release tracks)](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/latest) |
 | WVP source package | **`0.6.0`** · [`Cargo.toml`](reference/rust/wvp-release-check/Cargo.toml); source is not a release |
 | AUNEYA published release | **[auneya-v2.9.0](https://github.com/nightfall-wizard/wizard-verification-protocol/releases/tag/auneya-v2.9.0)** · distinct from WVP |
-| AUNEYA research implementation | **v2.9** · [latest research specification](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md); matching published release recorded |
+| AUNEYA research implementation | **v2.20** · [latest research specification](docs/auneya/AUNEYA-MISSION-CONTRACT-V2.20.md); not a published v2.20 release |
 | AUNEYA historical research v1.10 | **[v1.10](docs/auneya/AUNEYA-INDEPENDENT-HIGHWATER-V1.10.md)** · not a published v1.10 release |
 
 *Release API snapshot checked on 2026-12-10T19:56:53Z UTC; this snapshot is not real-time.
@@ -508,14 +508,25 @@ Each row links to committed source, an engineering document and an adversarial t
 | v2.7 | Authenticated keeper quorum | [code](tools/auneya/auneya_keeper_quorum_v27.py) · [spec](docs/auneya/AUNEYA-KEEPER-QUORUM-V2.7.md) · [tests](tests/test_auneya_keeper_quorum_v27.py) |
 | v2.8 | Authenticated recipient recovery | [code](tools/auneya/auneya_recipient_recovery_v28.py) · [spec](docs/auneya/AUNEYA-RECIPIENT-RECOVERY-V2.8.md) · [tests](tests/test_auneya_recipient_recovery_v28.py) |
 | v2.9 | Portable recovery bundles | [code](tools/auneya/auneya_portable_recovery_v29.py) · [spec](docs/auneya/AUNEYA-PORTABLE-RECOVERY-V2.9.md) · [tests](tests/test_auneya_portable_recovery_v29.py) |
+| v2.10 | Policy Transition Authorization | [code](tools/auneya/auneya_policy_transition_v210.py) · [spec](docs/auneya/AUNEYA-POLICY-TRANSITION-V2.10.md) · [tests](tests/test_auneya_accel_v210.py) |
+| v2.11 | Witness History Audit | [code](tools/auneya/auneya_witness_history_v211.py) · [spec](docs/auneya/AUNEYA-WITNESS-HISTORY-V2.11.md) · [tests](tests/test_auneya_accel_v211.py) |
+| v2.12 | Bounded Wire Framing | [code](tools/auneya/auneya_wire_framing_v212.py) · [spec](docs/auneya/AUNEYA-WIRE-FRAMING-V2.12.md) · [tests](tests/test_auneya_accel_v212.py) |
+| v2.13 | Authenticated TLS Transport | [code](tools/auneya/auneya_authenticated_tls_v213.py) · [spec](docs/auneya/AUNEYA-AUTHENTICATED-TLS-V2.13.md) · [tests](tests/test_auneya_accel_v213.py) |
+| v2.14 | Persistent Offline Outbox | [code](tools/auneya/auneya_offline_outbox_v214.py) · [spec](docs/auneya/AUNEYA-OFFLINE-OUTBOX-V2.14.md) · [tests](tests/test_auneya_accel_v214.py) |
+| v2.15 | Field-Trial Artifact Commitments | [code](tools/auneya/auneya_artifact_commitments_v215.py) · [spec](docs/auneya/AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md) · [tests](tests/test_auneya_accel_v215.py) |
+| v2.16 | Independent Runtime Verification | [code](tools/auneya/auneya_runtime_v216.py) · [spec](docs/auneya/AUNEYA-RUNTIME-V2.16.md) · [tests](tests/test_auneya_accel_v216.py) |
+| v2.17 | Differential Adversarial Testing | [code](tools/auneya/auneya_differential_v217.py) · [spec](docs/auneya/AUNEYA-DIFFERENTIAL-V2.17.md) · [tests](tests/test_auneya_accel_v217.py) |
+| v2.18 | Phone-First Resource Profiling | [code](tools/auneya/auneya_resource_profile_v218.py) · [spec](docs/auneya/AUNEYA-RESOURCE-PROFILE-V2.18.md) · [tests](tests/test_auneya_accel_v218.py) |
+| v2.19 | Integrated Retention Conformance | [code](tools/auneya/auneya_retention_conformance_v219.py) · [spec](docs/auneya/AUNEYA-RETENTION-CONFORMANCE-V2.19.md) · [tests](tests/test_auneya_accel_v219.py) |
+| v2.20 | Machine-Readable Mission Contracts | [code](tools/auneya/auneya_mission_contract_v220.py) · [spec](docs/auneya/AUNEYA-MISSION-CONTRACT-V2.20.md) · [tests](tests/test_auneya_accel_v220.py) |
 
 ## Contribute to the Provable Web
 
 **Developers wanted:** cryptography, Python, Rust, JavaScript, Android/Termux and independent reproducibility.
 
-Start with the [contribution guide](CONTRIBUTING.md) and [v2.9 conformance tests](tests/test_auneya_portable_recovery_v29.py).
+Start with the [contribution guide](CONTRIBUTING.md) and [v2.20 conformance tests](tests/test_auneya_accel_v220.py).
 
-Run `python3 -m unittest discover -s tests -p test_auneya_portable_recovery_v29.py -v` to reproduce the current cryptographic capability.
+Run `python3 -m unittest discover -s tests -p test_auneya_accel_v220.py -v` to reproduce the current cryptographic capability.
 
 Independent contributions are welcome. Final integration authority remains with nightfall-wizard.
 

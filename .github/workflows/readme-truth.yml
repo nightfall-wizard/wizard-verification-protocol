@@ -46,6 +46,12 @@ jobs:
           openssl version
           python3 -m unittest discover -s tests -p 'test_auneya_keeper_quorum_v27.py' -v
 
+      - name: AUNEYA accelerated v2.10-v2.20 conformance
+        run: |
+          openssl version
+          node --version
+          python3 -m unittest discover -s tests -p 'test_auneya_accel_v*.py' -v
+
       - name: WVP source verification conformance
         run: |
           python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v

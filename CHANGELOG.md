@@ -124,3 +124,91 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Existing v2.4/v2.5 trust integration.
 - Real-signature adversarial regression tests.
 - No network or economic activation.
+
+
+## AUNEYA v2.10.0 - Policy Transition Authorization
+
+- Specification: docs/auneya/AUNEYA-POLICY-TRANSITION-V2.10.md
+- Source: tools/auneya/auneya_policy_transition_v210.py
+- Tests: tests/test_auneya_accel_v210.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.11.0 - Witness History Audit
+
+- Specification: docs/auneya/AUNEYA-WITNESS-HISTORY-V2.11.md
+- Source: tools/auneya/auneya_witness_history_v211.py
+- Tests: tests/test_auneya_accel_v211.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.12.0 - Bounded Wire Framing
+
+- Specification: docs/auneya/AUNEYA-WIRE-FRAMING-V2.12.md
+- Source: tools/auneya/auneya_wire_framing_v212.py
+- Tests: tests/test_auneya_accel_v212.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.13.0 - Authenticated TLS Transport
+
+- Specification: docs/auneya/AUNEYA-AUTHENTICATED-TLS-V2.13.md
+- Source: tools/auneya/auneya_authenticated_tls_v213.py
+- Tests: tests/test_auneya_accel_v213.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.14.0 - Persistent Offline Outbox
+
+- Specification: docs/auneya/AUNEYA-OFFLINE-OUTBOX-V2.14.md
+- Source: tools/auneya/auneya_offline_outbox_v214.py
+- Tests: tests/test_auneya_accel_v214.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.15.0 - Field-Trial Artifact Commitments
+
+- Specification: docs/auneya/AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md
+- Source: tools/auneya/auneya_artifact_commitments_v215.py
+- Tests: tests/test_auneya_accel_v215.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.16.0 - Independent Runtime Verification
+
+- Specification: docs/auneya/AUNEYA-RUNTIME-V2.16.md
+- Source: tools/auneya/auneya_runtime_v216.py
+- Tests: tests/test_auneya_accel_v216.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.17.0 - Differential Adversarial Testing
+
+- Specification: docs/auneya/AUNEYA-DIFFERENTIAL-V2.17.md
+- Source: tools/auneya/auneya_differential_v217.py
+- Tests: tests/test_auneya_accel_v217.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.18.0 - Phone-First Resource Profiling
+
+- Specification: docs/auneya/AUNEYA-RESOURCE-PROFILE-V2.18.md
+- Source: tools/auneya/auneya_resource_profile_v218.py
+- Tests: tests/test_auneya_accel_v218.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.19.0 - Integrated Retention Conformance
+
+- Specification: docs/auneya/AUNEYA-RETENTION-CONFORMANCE-V2.19.md
+- Source: tools/auneya/auneya_retention_conformance_v219.py
+- Tests: tests/test_auneya_accel_v219.py
+- Existing production and economic gates preserved.
+
+
+## AUNEYA v2.20.0 - Machine-Readable Mission Contracts
+
+- Specification: docs/auneya/AUNEYA-MISSION-CONTRACT-V2.20.md
+- Source: tools/auneya/auneya_mission_contract_v220.py
+- Tests: tests/test_auneya_accel_v220.py
+- Existing production and economic gates preserved.

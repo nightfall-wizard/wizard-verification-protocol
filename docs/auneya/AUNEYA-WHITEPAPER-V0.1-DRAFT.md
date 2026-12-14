@@ -1083,3 +1083,47 @@ economic activation gates remain outstanding.
 
 Next architectural dependency: v2.10 policy
 transition authorization.
+
+### v2.10 engineering capability
+
+[Policy Transition Authorization](AUNEYA-POLICY-TRANSITION-V2.10.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.11 engineering capability
+
+[Witness History Audit](AUNEYA-WITNESS-HISTORY-V2.11.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.12 engineering capability
+
+[Bounded Wire Framing](AUNEYA-WIRE-FRAMING-V2.12.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.13 engineering capability
+
+[Authenticated TLS Transport](AUNEYA-AUTHENTICATED-TLS-V2.13.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.14 engineering capability
+
+[Persistent Offline Outbox](AUNEYA-OFFLINE-OUTBOX-V2.14.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.15 engineering capability
+
+[Field-Trial Artifact Commitments](AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.16 engineering capability
+
+[Independent Runtime Verification](AUNEYA-RUNTIME-V2.16.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.17 engineering capability
+
+[Differential Adversarial Testing](AUNEYA-DIFFERENTIAL-V2.17.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.18 engineering capability
+
+[Phone-First Resource Profiling](AUNEYA-RESOURCE-PROFILE-V2.18.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.19 engineering capability
+
+[Integrated Retention Conformance](AUNEYA-RETENTION-CONFORMANCE-V2.19.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.20 engineering capability
+
+[Machine-Readable Mission Contracts](AUNEYA-MISSION-CONTRACT-V2.20.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.

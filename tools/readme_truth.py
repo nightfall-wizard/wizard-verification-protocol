@@ -238,6 +238,17 @@ MILESTONES = (
     ('2.7', 'Authenticated keeper quorum', 'auneya_keeper_quorum_v27.py', 'AUNEYA-KEEPER-QUORUM-V2.7.md', 'test_auneya_keeper_quorum_v27.py'),
     ('2.8', 'Authenticated recipient recovery', 'auneya_recipient_recovery_v28.py', 'AUNEYA-RECIPIENT-RECOVERY-V2.8.md', 'test_auneya_recipient_recovery_v28.py'),
     ('2.9', 'Portable recovery bundles', 'auneya_portable_recovery_v29.py', 'AUNEYA-PORTABLE-RECOVERY-V2.9.md', 'test_auneya_portable_recovery_v29.py'),
+    ('2.10', 'Policy Transition Authorization', 'auneya_policy_transition_v210.py', 'AUNEYA-POLICY-TRANSITION-V2.10.md', 'test_auneya_accel_v210.py'),
+    ('2.11', 'Witness History Audit', 'auneya_witness_history_v211.py', 'AUNEYA-WITNESS-HISTORY-V2.11.md', 'test_auneya_accel_v211.py'),
+    ('2.12', 'Bounded Wire Framing', 'auneya_wire_framing_v212.py', 'AUNEYA-WIRE-FRAMING-V2.12.md', 'test_auneya_accel_v212.py'),
+    ('2.13', 'Authenticated TLS Transport', 'auneya_authenticated_tls_v213.py', 'AUNEYA-AUTHENTICATED-TLS-V2.13.md', 'test_auneya_accel_v213.py'),
+    ('2.14', 'Persistent Offline Outbox', 'auneya_offline_outbox_v214.py', 'AUNEYA-OFFLINE-OUTBOX-V2.14.md', 'test_auneya_accel_v214.py'),
+    ('2.15', 'Field-Trial Artifact Commitments', 'auneya_artifact_commitments_v215.py', 'AUNEYA-ARTIFACT-COMMITMENTS-V2.15.md', 'test_auneya_accel_v215.py'),
+    ('2.16', 'Independent Runtime Verification', 'auneya_runtime_v216.py', 'AUNEYA-RUNTIME-V2.16.md', 'test_auneya_accel_v216.py'),
+    ('2.17', 'Differential Adversarial Testing', 'auneya_differential_v217.py', 'AUNEYA-DIFFERENTIAL-V2.17.md', 'test_auneya_accel_v217.py'),
+    ('2.18', 'Phone-First Resource Profiling', 'auneya_resource_profile_v218.py', 'AUNEYA-RESOURCE-PROFILE-V2.18.md', 'test_auneya_accel_v218.py'),
+    ('2.19', 'Integrated Retention Conformance', 'auneya_retention_conformance_v219.py', 'AUNEYA-RETENTION-CONFORMANCE-V2.19.md', 'test_auneya_accel_v219.py'),
+    ('2.20', 'Machine-Readable Mission Contracts', 'auneya_mission_contract_v220.py', 'AUNEYA-MISSION-CONTRACT-V2.20.md', 'test_auneya_accel_v220.py'),
 )
 
 
