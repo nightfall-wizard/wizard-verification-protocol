@@ -220,3 +220,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-ACTION-AUTH-V2.21.md
 - Tests: tests/test_auneya_action_v221.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.22.0 - Bounded Autonomous Planning
+
+- Source: tools/auneya/auneya_bounded_plan_v222.py
+- Specification: docs/auneya/AUNEYA-BOUNDED-PLAN-V2.22.md
+- Tests: tests/test_auneya_action_v222.py
+- Existing independent acceptance gates preserved.

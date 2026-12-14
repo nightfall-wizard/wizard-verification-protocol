@@ -897,3 +897,7 @@ economic activation gates remain unchanged.
 ### v2.21 engineering capability
 
 [Cryptographic Action Authorization](AUNEYA-ACTION-AUTH-V2.21.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.22 engineering capability
+
+[Bounded Autonomous Planning](AUNEYA-BOUNDED-PLAN-V2.22.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
