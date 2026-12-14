@@ -881,3 +881,7 @@ economic activation gates remain unchanged.
 ### v2.17 engineering capability
 
 [Differential Adversarial Testing](AUNEYA-DIFFERENTIAL-V2.17.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.18 engineering capability
+
+[Phone-First Resource Profiling](AUNEYA-RESOURCE-PROFILE-V2.18.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.

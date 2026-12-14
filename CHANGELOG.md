@@ -188,3 +188,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_differential_v217.py
 - Tests: tests/test_auneya_accel_v217.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.18.0 - Phone-First Resource Profiling
+
+- Specification: docs/auneya/AUNEYA-RESOURCE-PROFILE-V2.18.md
+- Source: tools/auneya/auneya_resource_profile_v218.py
+- Tests: tests/test_auneya_accel_v218.py
+- Existing production and economic gates preserved.
