@@ -1183,3 +1183,19 @@ transition authorization.
 ### v2.34 engineering capability
 
 [Adversarial Autonomy Conformance](AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.35 engineering capability
+
+[Integrated Mission Conformance](AUNEYA-MISSION-CONFORMANCE-V2.35.md).
+
+The bounded local mission interface integrates existing
+authorization, execution, resource reservation, persistent
+effects and signed outcome verification.
+
+Public software distribution is distinct from authorization
+of a production network.
+
+Independent validation and existing gates remain binding.
+
+Next architectural dependency: v3.0 Verifiable Autonomous
+Action Protocol.

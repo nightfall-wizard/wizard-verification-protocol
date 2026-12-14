@@ -324,3 +324,14 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md
 - Tests: tests/test_auneya_action_v234.py
 - Existing independent acceptance gates preserved.
+
+## AUNEYA v2.35.0
+
+- Integrated bounded mission execution.
+- Complete invocation preflight.
+- Persistent effect replay and restart continuation.
+- Portable signed mission outcome bundles.
+- Externally pinned outcome verification.
+- Adversarial mission conformance tests.
+- WVP v0.6.0 preserved.
+- Existing production gates preserved.
