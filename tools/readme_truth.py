@@ -247,6 +247,7 @@ MILESTONES = (
     ('2.16', 'Independent Runtime Verification', 'auneya_runtime_v216.py', 'AUNEYA-RUNTIME-V2.16.md', 'test_auneya_accel_v216.py'),
     ('2.17', 'Differential Adversarial Testing', 'auneya_differential_v217.py', 'AUNEYA-DIFFERENTIAL-V2.17.md', 'test_auneya_accel_v217.py'),
     ('2.18', 'Phone-First Resource Profiling', 'auneya_resource_profile_v218.py', 'AUNEYA-RESOURCE-PROFILE-V2.18.md', 'test_auneya_accel_v218.py'),
+    ('2.19', 'Integrated Retention Conformance', 'auneya_retention_conformance_v219.py', 'AUNEYA-RETENTION-CONFORMANCE-V2.19.md', 'test_auneya_accel_v219.py'),
 )
 
 

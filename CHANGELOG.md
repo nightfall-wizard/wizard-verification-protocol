@@ -196,3 +196,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_resource_profile_v218.py
 - Tests: tests/test_auneya_accel_v218.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.19.0 - Integrated Retention Conformance
+
+- Specification: docs/auneya/AUNEYA-RETENTION-CONFORMANCE-V2.19.md
+- Source: tools/auneya/auneya_retention_conformance_v219.py
+- Tests: tests/test_auneya_accel_v219.py
+- Existing production and economic gates preserved.

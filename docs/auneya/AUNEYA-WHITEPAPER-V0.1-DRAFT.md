@@ -1119,3 +1119,7 @@ transition authorization.
 ### v2.18 engineering capability
 
 [Phone-First Resource Profiling](AUNEYA-RESOURCE-PROFILE-V2.18.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.19 engineering capability
+
+[Integrated Retention Conformance](AUNEYA-RETENTION-CONFORMANCE-V2.19.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
