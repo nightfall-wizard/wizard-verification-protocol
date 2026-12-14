@@ -249,6 +249,20 @@ MILESTONES = (
     ('2.18', 'Phone-First Resource Profiling', 'auneya_resource_profile_v218.py', 'AUNEYA-RESOURCE-PROFILE-V2.18.md', 'test_auneya_accel_v218.py'),
     ('2.19', 'Integrated Retention Conformance', 'auneya_retention_conformance_v219.py', 'AUNEYA-RETENTION-CONFORMANCE-V2.19.md', 'test_auneya_accel_v219.py'),
     ('2.20', 'Machine-Readable Mission Contracts', 'auneya_mission_contract_v220.py', 'AUNEYA-MISSION-CONTRACT-V2.20.md', 'test_auneya_accel_v220.py'),
+    ('2.21', 'Cryptographic Action Authorization', 'auneya_action_auth_v221.py', 'AUNEYA-ACTION-AUTH-V2.21.md', 'test_auneya_action_v221.py'),
+    ('2.22', 'Bounded Autonomous Planning', 'auneya_bounded_plan_v222.py', 'AUNEYA-BOUNDED-PLAN-V2.22.md', 'test_auneya_action_v222.py'),
+    ('2.23', 'Persistent Task Execution', 'auneya_task_store_v223.py', 'AUNEYA-TASK-STORE-V2.23.md', 'test_auneya_action_v223.py'),
+    ('2.24', 'Isolated Action Execution', 'auneya_isolated_action_v224.py', 'AUNEYA-ISOLATED-ACTION-V2.24.md', 'test_auneya_action_v224.py'),
+    ('2.25', 'Before-and-After Evidence', 'auneya_state_evidence_v225.py', 'AUNEYA-STATE-EVIDENCE-V2.25.md', 'test_auneya_action_v225.py'),
+    ('2.26', 'Signed Action Receipts', 'auneya_signed_receipt_v226.py', 'AUNEYA-SIGNED-RECEIPT-V2.26.md', 'test_auneya_action_v226.py'),
+    ('2.27', 'Independent Outcome Verification', 'auneya_outcome_verify_v227.py', 'AUNEYA-OUTCOME-VERIFY-V2.27.md', 'test_auneya_action_v227.py'),
+    ('2.28', 'Automated Failure Classification', 'auneya_failure_classify_v228.py', 'AUNEYA-FAILURE-CLASSIFY-V2.28.md', 'test_auneya_action_v228.py'),
+    ('2.29', 'Controlled Recovery', 'auneya_controlled_recovery_v229.py', 'AUNEYA-CONTROLLED-RECOVERY-V2.29.md', 'test_auneya_action_v229.py'),
+    ('2.30', 'Retry and Reconciliation', 'auneya_retry_reconcile_v230.py', 'AUNEYA-RETRY-RECONCILE-V2.30.md', 'test_auneya_action_v230.py'),
+    ('2.31', 'Verifiable Agent Coordination', 'auneya_agent_coordination_v231.py', 'AUNEYA-AGENT-COORDINATION-V2.31.md', 'test_auneya_action_v231.py'),
+    ('2.32', 'Enforceable Resource Budgets', 'auneya_resource_budget_v232.py', 'AUNEYA-RESOURCE-BUDGET-V2.32.md', 'test_auneya_action_v232.py'),
+    ('2.33', 'Evidence-Based Adaptation', 'auneya_evidence_adaptation_v233.py', 'AUNEYA-EVIDENCE-ADAPTATION-V2.33.md', 'test_auneya_action_v233.py'),
+    ('2.34', 'Adversarial Autonomy Conformance', 'auneya_autonomy_conformance_v234.py', 'AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md', 'test_auneya_action_v234.py'),
 )
 
 

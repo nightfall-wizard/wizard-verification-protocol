@@ -1127,3 +1127,59 @@ transition authorization.
 ### v2.20 engineering capability
 
 [Machine-Readable Mission Contracts](AUNEYA-MISSION-CONTRACT-V2.20.md). See the versioned specification, implementation and conformance tests for the exact capability and remaining acceptance boundaries.
+
+### v2.21 engineering capability
+
+[Cryptographic Action Authorization](AUNEYA-ACTION-AUTH-V2.21.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.22 engineering capability
+
+[Bounded Autonomous Planning](AUNEYA-BOUNDED-PLAN-V2.22.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.23 engineering capability
+
+[Persistent Task Execution](AUNEYA-TASK-STORE-V2.23.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.24 engineering capability
+
+[Isolated Action Execution](AUNEYA-ISOLATED-ACTION-V2.24.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.25 engineering capability
+
+[Before-and-After Evidence](AUNEYA-STATE-EVIDENCE-V2.25.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.26 engineering capability
+
+[Signed Action Receipts](AUNEYA-SIGNED-RECEIPT-V2.26.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.27 engineering capability
+
+[Independent Outcome Verification](AUNEYA-OUTCOME-VERIFY-V2.27.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.28 engineering capability
+
+[Automated Failure Classification](AUNEYA-FAILURE-CLASSIFY-V2.28.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.29 engineering capability
+
+[Controlled Recovery](AUNEYA-CONTROLLED-RECOVERY-V2.29.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.30 engineering capability
+
+[Retry and Reconciliation](AUNEYA-RETRY-RECONCILE-V2.30.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.31 engineering capability
+
+[Verifiable Agent Coordination](AUNEYA-AGENT-COORDINATION-V2.31.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.32 engineering capability
+
+[Enforceable Resource Budgets](AUNEYA-RESOURCE-BUDGET-V2.32.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.33 engineering capability
+
+[Evidence-Based Adaptation](AUNEYA-EVIDENCE-ADAPTATION-V2.33.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.34 engineering capability
+
+[Adversarial Autonomy Conformance](AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

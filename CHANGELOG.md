@@ -212,3 +212,115 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Source: tools/auneya/auneya_mission_contract_v220.py
 - Tests: tests/test_auneya_accel_v220.py
 - Existing production and economic gates preserved.
+
+
+## AUNEYA v2.21.0 - Cryptographic Action Authorization
+
+- Source: tools/auneya/auneya_action_auth_v221.py
+- Specification: docs/auneya/AUNEYA-ACTION-AUTH-V2.21.md
+- Tests: tests/test_auneya_action_v221.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.22.0 - Bounded Autonomous Planning
+
+- Source: tools/auneya/auneya_bounded_plan_v222.py
+- Specification: docs/auneya/AUNEYA-BOUNDED-PLAN-V2.22.md
+- Tests: tests/test_auneya_action_v222.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.23.0 - Persistent Task Execution
+
+- Source: tools/auneya/auneya_task_store_v223.py
+- Specification: docs/auneya/AUNEYA-TASK-STORE-V2.23.md
+- Tests: tests/test_auneya_action_v223.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.24.0 - Isolated Action Execution
+
+- Source: tools/auneya/auneya_isolated_action_v224.py
+- Specification: docs/auneya/AUNEYA-ISOLATED-ACTION-V2.24.md
+- Tests: tests/test_auneya_action_v224.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.25.0 - Before-and-After Evidence
+
+- Source: tools/auneya/auneya_state_evidence_v225.py
+- Specification: docs/auneya/AUNEYA-STATE-EVIDENCE-V2.25.md
+- Tests: tests/test_auneya_action_v225.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.26.0 - Signed Action Receipts
+
+- Source: tools/auneya/auneya_signed_receipt_v226.py
+- Specification: docs/auneya/AUNEYA-SIGNED-RECEIPT-V2.26.md
+- Tests: tests/test_auneya_action_v226.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.27.0 - Independent Outcome Verification
+
+- Source: tools/auneya/auneya_outcome_verify_v227.py
+- Specification: docs/auneya/AUNEYA-OUTCOME-VERIFY-V2.27.md
+- Tests: tests/test_auneya_action_v227.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.28.0 - Automated Failure Classification
+
+- Source: tools/auneya/auneya_failure_classify_v228.py
+- Specification: docs/auneya/AUNEYA-FAILURE-CLASSIFY-V2.28.md
+- Tests: tests/test_auneya_action_v228.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.29.0 - Controlled Recovery
+
+- Source: tools/auneya/auneya_controlled_recovery_v229.py
+- Specification: docs/auneya/AUNEYA-CONTROLLED-RECOVERY-V2.29.md
+- Tests: tests/test_auneya_action_v229.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.30.0 - Retry and Reconciliation
+
+- Source: tools/auneya/auneya_retry_reconcile_v230.py
+- Specification: docs/auneya/AUNEYA-RETRY-RECONCILE-V2.30.md
+- Tests: tests/test_auneya_action_v230.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.31.0 - Verifiable Agent Coordination
+
+- Source: tools/auneya/auneya_agent_coordination_v231.py
+- Specification: docs/auneya/AUNEYA-AGENT-COORDINATION-V2.31.md
+- Tests: tests/test_auneya_action_v231.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.32.0 - Enforceable Resource Budgets
+
+- Source: tools/auneya/auneya_resource_budget_v232.py
+- Specification: docs/auneya/AUNEYA-RESOURCE-BUDGET-V2.32.md
+- Tests: tests/test_auneya_action_v232.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.33.0 - Evidence-Based Adaptation
+
+- Source: tools/auneya/auneya_evidence_adaptation_v233.py
+- Specification: docs/auneya/AUNEYA-EVIDENCE-ADAPTATION-V2.33.md
+- Tests: tests/test_auneya_action_v233.py
+- Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.34.0 - Adversarial Autonomy Conformance
+
+- Source: tools/auneya/auneya_autonomy_conformance_v234.py
+- Specification: docs/auneya/AUNEYA-AUTONOMY-CONFORMANCE-V2.34.md
+- Tests: tests/test_auneya_action_v234.py
+- Existing independent acceptance gates preserved.

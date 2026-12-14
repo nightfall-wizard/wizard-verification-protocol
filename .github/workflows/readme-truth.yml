@@ -52,6 +52,11 @@ jobs:
           node --version
           python3 -m unittest discover -s tests -p 'test_auneya_accel_v*.py' -v
 
+      - name: AUNEYA bounded autonomy conformance
+        run: |
+          openssl version
+          python3 -m unittest discover -s tests -p 'test_auneya_action_v*.py' -v
+
       - name: WVP source verification conformance
         run: |
           python3 -m unittest discover -s tests -p test_wvp_source_verify.py -v
