@@ -308,3 +308,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-RESOURCE-BUDGET-V2.32.md
 - Tests: tests/test_auneya_action_v232.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.33.0 - Evidence-Based Adaptation
+
+- Source: tools/auneya/auneya_evidence_adaptation_v233.py
+- Specification: docs/auneya/AUNEYA-EVIDENCE-ADAPTATION-V2.33.md
+- Tests: tests/test_auneya_action_v233.py
+- Existing independent acceptance gates preserved.
