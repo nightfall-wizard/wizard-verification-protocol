@@ -1012,3 +1012,7 @@ transition authorization.
 ### v2.22 engineering capability
 
 [Bounded Autonomous Planning](AUNEYA-BOUNDED-PLAN-V2.22.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.
+
+### v2.23 engineering capability
+
+[Persistent Task Execution](AUNEYA-TASK-STORE-V2.23.md). Controlled local research implementation. See the versioned specification and tests for the exact acceptance boundaries.

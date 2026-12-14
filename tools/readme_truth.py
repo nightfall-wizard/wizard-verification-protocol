@@ -251,6 +251,7 @@ MILESTONES = (
     ('2.20', 'Machine-Readable Mission Contracts', 'auneya_mission_contract_v220.py', 'AUNEYA-MISSION-CONTRACT-V2.20.md', 'test_auneya_accel_v220.py'),
     ('2.21', 'Cryptographic Action Authorization', 'auneya_action_auth_v221.py', 'AUNEYA-ACTION-AUTH-V2.21.md', 'test_auneya_action_v221.py'),
     ('2.22', 'Bounded Autonomous Planning', 'auneya_bounded_plan_v222.py', 'AUNEYA-BOUNDED-PLAN-V2.22.md', 'test_auneya_action_v222.py'),
+    ('2.23', 'Persistent Task Execution', 'auneya_task_store_v223.py', 'AUNEYA-TASK-STORE-V2.23.md', 'test_auneya_action_v223.py'),
 )
 
 

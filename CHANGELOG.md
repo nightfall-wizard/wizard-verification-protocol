@@ -228,3 +228,11 @@ This changelog records WVP evidence process changes. It is not an audit and not 
 - Specification: docs/auneya/AUNEYA-BOUNDED-PLAN-V2.22.md
 - Tests: tests/test_auneya_action_v222.py
 - Existing independent acceptance gates preserved.
+
+
+## AUNEYA v2.23.0 - Persistent Task Execution
+
+- Source: tools/auneya/auneya_task_store_v223.py
+- Specification: docs/auneya/AUNEYA-TASK-STORE-V2.23.md
+- Tests: tests/test_auneya_action_v223.py
+- Existing independent acceptance gates preserved.
